@@ -2,19 +2,72 @@
 
 ![Project logo](assets/logo.svg)
 
-This project runs learning agents and their environments inside Qiskit circuits.
-It includes an original tabular task, a many-qubit quantum-control workflow,
-a separate finite-grid CartPole prototype, and a small-scale apples-to-apples
-benchmark comparing classical JAX CPU, Qiskit Aer, and live IBM Quantum
-hardware (`ibm_fez`). Learned memory, action selection, environment operations,
-and updates execute on qubit registers. The host builds circuits and analyzes
-final results.
+## What this project is (in plain English)
 
-Start with the [plain-language guide](docs/plain-language-guide.md). It explains
-the learning loop and compares the circuit structure with a GPU system that keeps
-the environment and agent in VRAM.
-Use the [nomenclature and glossary](docs/nomenclature-and-glossary.md) to look up
-symbols, units, abbreviations, and project terms.
+Normally, quantum reinforcement learning works like a slow back-and-forth game
+of tennis: a Python program runs the environment, sends a circuit to a quantum
+chip, reads the result back, updates the agent in Python, and repeats for every
+single step.
+
+**This project puts the entire learning loop inside one single quantum circuit.**
+The environment, the agent's memory, action choices, rewards, and memory updates
+all live together on qubits. Python only builds the circuit once at the start
+and reads the final scores at the end — similar in spirit to keeping a fast GPU
+reinforcement-learning loop completely inside GPU memory (VRAM) instead of
+bouncing back to the CPU on every step.
+
+We tested this idea across four experiments, from a small real-hardware
+benchmark up to 156-qubit simulations:
+
+| Experiment | What it tests | Where it ran |
+| --- | --- | --- |
+| **Small-scale apples-to-apples benchmark** (`benchmark/`) | 1–2 quantum gate controllers (`4–6` qubits) learning to build an entangled state | **Real IBM `ibm_fez` quantum processor**, laptop Aer simulator, and classical JAX CPU |
+| **Many-qubit quantum control** (`src/qpu_rl/large_*`) | Scaling the same local gate controllers up to `64–78` system qubits (`156` total) | Classical simulators + offline IBM target compilation |
+| **Resident CartPole prototype** (`src/qpu_rl/cartpole_*`) | A coarse 4-variable pole-balancing environment + 96-qubit Q table in one `156`-qubit circuit | Classical simulators + short offline IBM target pilots |
+| **Original tabular Q-learning** (`src/qpu_rl/circuit.py`) | A 2-state, 2-action delayed-reward task with a 4-entry Q table in `19` qubits | Classical simulators + offline IBM target compilation |
+
+## Main conclusions
+
+1. **A real quantum computer actually learned on its own — inside one circuit.**
+   On IBM's live `ibm_fez` quantum processor, 1,024 independent agents started
+   out guessing wrong (**27%** score). After **2 rounds** of on-chip practice
+   with zero Python feedback, their score jumped to **71%** (picking the right
+   action **70%** of the time). When we ran the exact same circuit length with
+   learning turned off (a "frozen" control), the score stayed low (**34%** vs.
+   **64%** with learning on), proving the chip genuinely learned rather than
+   benefiting from a noise quirk.
+2. **Today's quantum noise creates a "too much practice" ceiling.**
+   In ideal math and even in IBM's noisy laptop simulator (`FakeFez`), practicing
+   for **4 rounds** beats **2 rounds** (**90%–100%** vs. **86%–96%**). On the
+   **real** quantum chip, **2 rounds (71%) beat 4 rounds (64%)**: every extra
+   round adds more gates and qubit resets, and physical errors pile up faster
+   than the small extra learning gain. Growing from 1 controller (`4` qubits) to
+   2 controllers (`6` qubits) still showed real learning (**22% → 35%**), but
+   hardware noise cut performance roughly in half compared to the noisy
+   simulator (**72%**).
+3. **Speed reality check: a regular laptop CPU is thousands of times faster here.**
+   Running 1,024 independent learners on a MacBook M3 CPU with compiled **JAX**
+   took **~0.08 milliseconds** (~9–18 million learners/sec) — roughly
+   **2,650×–5,500× faster** than pure physical circuit execution on `ibm_fez`
+   (**268–310 ms**), plus **~7.4–8.7 seconds** of cloud/queue wait per job.
+   *One interesting twist:* the real quantum chip's pure execution time
+   (~290 ms) was **2.4×–3.2× faster** than simulating that same *noisy* circuit
+   on the laptop with Aer (~710–905 ms), even though a direct classical algorithm
+   in JAX beats both by orders of magnitude.
+4. **Honest bottom line:**
+   This repository proves as an engineering demonstration that a complete
+   reinforcement-learning loop can live and learn directly on real quantum
+   hardware. It does **not** show a quantum speed or accuracy advantage on these
+   tasks, and today's pre-fault-tolerant noise still prevents running the larger
+   circuits in this repo (19-qubit tabular Q-learning, 156-qubit CartPole, or
+   `64–78`-qubit GHZ control) reliably on physical hardware.
+
+For a deeper plain-language walkthrough (including how this compares to a GPU
+and VRAM), read the [plain-language guide](docs/plain-language-guide.md).
+To look up any symbol, unit, or term, use the
+[nomenclature and glossary](docs/nomenclature-and-glossary.md).
+
+---
 
 ## Real-hardware apples-to-apples benchmark (JAX CPU vs. Aer vs. ibm_fez)
 
