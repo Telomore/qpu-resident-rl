@@ -1,0 +1,23 @@
+flowchart TB
+    HOST["Python host: configure, build, and launch"]
+    subgraph GPU["Classical GPU design: example architecture"]
+        direction TB
+        VRAM["VRAM arrays: environment state, model, and learning work"]
+        GPUSTEP["GPU program: choose action, advance physics, compute reward"]
+        GPULEARN["GPU program: update learned model"]
+        VRAM --> GPUSTEP --> GPULEARN
+        GPULEARN -->|"Keep data on the GPU"| VRAM
+    end
+    subgraph QPU["Implemented Qiskit circuit design"]
+        direction TB
+        QREG["Qubit registers: environment state, Q table, and work"]
+        QSTEP["Circuit gates: choose action, advance finite physics, compute reward"]
+        QLEARN["Circuit gates: update selected Q value"]
+        QREG --> QSTEP --> QLEARN
+        QLEARN -->|"Next fixed step; keep Q memory"| QREG
+    end
+    HOST --> GPU
+    HOST --> QPU
+    GPU --> OUTPUT["Python host: collect results after execution"]
+    QPU --> OUTPUT
+    OUTPUT --> STATUS["Current project runs QPU circuits in CPU simulators.<br/>No real GPU-versus-QPU speed comparison has been performed."]

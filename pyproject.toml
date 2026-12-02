@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qpu-resident-rl"
+version = "0.5.0"
+description = "Resident reinforcement learning and scalable quantum control in Qiskit"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = ["qiskit>=2.0,<3", "qiskit-aer>=0.17,<0.20", "qiskit-ibm-runtime>=0.40,<1", "numpy>=2,<3", "matplotlib>=3.10,<4"]
+
+[dependency-groups]
+benchmark = [
+    "jax>=0.12.1",
+]
+dev = ["pytest>=8,<10", "ruff>=0.12", "jupyterlab>=4,<5", "nbclient>=0.10,<1", "nbformat>=5,<6", "nbconvert>=7,<8", "pylatexenc>=2.10,<3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qpu_rl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

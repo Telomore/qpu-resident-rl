@@ -1,0 +1,2320 @@
+{
+  "interpretation": "Synthetic simulations; no real hardware execution.",
+  "versions": {
+    "python": "3.12.11",
+    "qiskit": "2.6.1",
+    "qiskit-aer": "0.18.2",
+    "qiskit-ibm-runtime": "0.51.0",
+    "numpy": "2.5.4"
+  },
+  "seed": 1729,
+  "ideal": [
+    {
+      "config": {
+        "episodes": 0,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.25,
+      "joint_total_variation": 0.015625,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.2890625,
+        "standard_error": 0.04888443120938274,
+        "approximate_95_percent_interval": [
+          1.1932490148296098,
+          1.3848759851703902
+        ],
+        "return_counts": {
+          "0": 124,
+          "1": 252,
+          "3": 136
+        },
+        "nominal_return_counts": {
+          "0": 124,
+          "1": 252,
+          "3": 136
+        },
+        "mean_nominal_return": 1.2890625,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,0,0,0": 512
+        },
+        "joint_counts": {
+          "0,0,0,0;1": 252,
+          "0,0,0,0;0": 124,
+          "0,0,0,0;3": 136
+        }
+      },
+      "compile_seconds": 0.11354304099222645,
+      "execution_seconds": 6.073307916987687,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 1651,
+        "two_qubit_gates": 1002,
+        "operations": {
+          "cx": 998,
+          "u2": 394,
+          "tdg": 364,
+          "t": 364,
+          "x": 104,
+          "reset": 28,
+          "u1": 28,
+          "h": 18,
+          "measure": 18,
+          "swap": 4,
+          "ccx": 2
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 1,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.3125,
+      "joint_total_variation": 0.04296875,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.3359375,
+        "standard_error": 0.03792056395200191,
+        "approximate_95_percent_interval": [
+          1.2616131946540763,
+          1.4102618053459237
+        ],
+        "return_counts": {
+          "0": 30,
+          "1": 381,
+          "3": 101
+        },
+        "nominal_return_counts": {
+          "0": 30,
+          "1": 381,
+          "3": 101
+        },
+        "mean_nominal_return": 1.3359375,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,0,0,0": 135,
+          "1,0,0,0": 236,
+          "0,0,0,3": 141
+        },
+        "joint_counts": {
+          "0,0,0,0;1": 71,
+          "1,0,0,0;1": 236,
+          "0,0,0,0;0": 30,
+          "0,0,0,3;1": 74,
+          "0,0,0,3;3": 67,
+          "0,0,0,0;3": 34
+        }
+      },
+      "compile_seconds": 0.0820149589999346,
+      "execution_seconds": 17.032557708997047,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 4723,
+        "two_qubit_gates": 2984,
+        "operations": {
+          "cx": 2976,
+          "tdg": 1080,
+          "t": 1080,
+          "u2": 1061,
+          "x": 250,
+          "u1": 93,
+          "reset": 72,
+          "h": 61,
+          "p": 22,
+          "measure": 18,
+          "ccx": 8,
+          "swap": 8,
+          "u3": 4
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 2,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.328125,
+      "joint_total_variation": 0.052734375,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.388671875,
+        "standard_error": 0.03676580157600794,
+        "approximate_95_percent_interval": [
+          1.3166109039110245,
+          1.4607328460889755
+        ],
+        "return_counts": {
+          "0": 11,
+          "1": 396,
+          "3": 105
+        },
+        "nominal_return_counts": {
+          "0": 11,
+          "1": 396,
+          "3": 105
+        },
+        "mean_nominal_return": 1.388671875,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,0,0,0": 265,
+          "0,3,0,3": 69,
+          "0,0,0,0": 36,
+          "0,0,0,3": 41,
+          "1,0,0,3": 101
+        },
+        "joint_counts": {
+          "1,0,0,0;1": 265,
+          "0,3,0,3;3": 69,
+          "0,0,0,0;3": 13,
+          "0,0,0,0;1": 12,
+          "0,0,0,3;3": 23,
+          "1,0,0,3;1": 101,
+          "0,0,0,0;0": 11,
+          "0,0,0,3;1": 18
+        }
+      },
+      "compile_seconds": 0.14505954198830295,
+      "execution_seconds": 35.84924670800683,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 7795,
+        "two_qubit_gates": 4966,
+        "operations": {
+          "cx": 4954,
+          "tdg": 1796,
+          "t": 1796,
+          "u2": 1725,
+          "x": 396,
+          "u1": 157,
+          "reset": 116,
+          "h": 105,
+          "p": 44,
+          "measure": 18,
+          "ccx": 14,
+          "swap": 12,
+          "u3": 8
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 4,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.5478515625,
+      "joint_total_variation": 0.052734375,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.5546875,
+        "standard_error": 0.03989750879577696,
+        "approximate_95_percent_interval": [
+          1.476488382760277,
+          1.632886617239723
+        ],
+        "return_counts": {
+          "0": 2,
+          "1": 367,
+          "3": 143
+        },
+        "nominal_return_counts": {
+          "0": 2,
+          "1": 367,
+          "3": 143
+        },
+        "mean_nominal_return": 1.5546875,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,0,0,0": 216,
+          "1,0,0,3": 148,
+          "1,3,0,3": 94,
+          "0,0,0,0": 4,
+          "0,3,0,3": 49,
+          "0,0,0,3": 1
+        },
+        "joint_counts": {
+          "1,0,0,0;1": 216,
+          "1,0,0,3;1": 148,
+          "1,3,0,3;3": 94,
+          "0,0,0,0;1": 2,
+          "0,3,0,3;3": 49,
+          "0,0,0,3;1": 1,
+          "0,0,0,0;0": 2
+        }
+      },
+      "compile_seconds": 0.18432074999145698,
+      "execution_seconds": 50.59654929199314,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 13939,
+        "two_qubit_gates": 8930,
+        "operations": {
+          "cx": 8910,
+          "tdg": 3228,
+          "t": 3228,
+          "u2": 3053,
+          "x": 688,
+          "u1": 285,
+          "reset": 204,
+          "h": 193,
+          "p": 88,
+          "ccx": 26,
+          "swap": 20,
+          "measure": 18,
+          "u3": 16
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 8,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 2.033942222595215,
+      "joint_total_variation": 0.06710505485534668,
+      "summary": {
+        "shots": 512,
+        "mean_return": 2.0,
+        "standard_error": 0.04423739552038088,
+        "approximate_95_percent_interval": [
+          1.9132947047800535,
+          2.0867052952199465
+        ],
+        "return_counts": {
+          "1": 256,
+          "3": 256
+        },
+        "nominal_return_counts": {
+          "1": 256,
+          "3": 256
+        },
+        "mean_nominal_return": 2.0,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,3,0,3": 234,
+          "1,0,0,0": 120,
+          "1,0,0,3": 136,
+          "0,3,0,3": 22
+        },
+        "joint_counts": {
+          "1,3,0,3;3": 234,
+          "1,0,0,0;1": 120,
+          "1,0,0,3;1": 136,
+          "0,3,0,3;3": 22
+        }
+      },
+      "compile_seconds": 0.31195937500160653,
+      "execution_seconds": 95.87680933299998,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 26227,
+        "two_qubit_gates": 16858,
+        "operations": {
+          "cx": 16822,
+          "tdg": 6092,
+          "t": 6092,
+          "u2": 5709,
+          "x": 1272,
+          "u1": 541,
+          "reset": 380,
+          "h": 369,
+          "p": 176,
+          "ccx": 50,
+          "swap": 36,
+          "u3": 32,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 16,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 2.6355487826469357,
+      "joint_total_variation": 0.030665016643609988,
+      "summary": {
+        "shots": 512,
+        "mean_return": 2.57421875,
+        "standard_error": 0.036217240468315634,
+        "approximate_95_percent_interval": [
+          2.5032329586821014,
+          2.6452045413178986
+        ],
+        "return_counts": {
+          "1": 109,
+          "3": 403
+        },
+        "nominal_return_counts": {
+          "1": 109,
+          "3": 403
+        },
+        "mean_nominal_return": 2.57421875,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,3,0,3": 402,
+          "1,0,0,3": 57,
+          "1,0,0,0": 52,
+          "0,3,0,3": 1
+        },
+        "joint_counts": {
+          "1,3,0,3;3": 402,
+          "1,0,0,3;1": 57,
+          "1,0,0,0;1": 52,
+          "0,3,0,3;3": 1
+        }
+      },
+      "compile_seconds": 0.5571097920037573,
+      "execution_seconds": 187.5985517920053,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 50803,
+        "two_qubit_gates": 32714,
+        "operations": {
+          "cx": 32646,
+          "tdg": 11820,
+          "t": 11820,
+          "u2": 11021,
+          "x": 2440,
+          "u1": 1053,
+          "reset": 732,
+          "h": 721,
+          "p": 352,
+          "ccx": 98,
+          "swap": 68,
+          "u3": 64,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "learning"
+    },
+    {
+      "config": {
+        "episodes": 16,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": false,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.25,
+      "joint_total_variation": 0.03125,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.228515625,
+        "standard_error": 0.046686618852770166,
+        "approximate_95_percent_interval": [
+          1.1370098520485705,
+          1.3200213979514295
+        ],
+        "return_counts": {
+          "0": 121,
+          "1": 272,
+          "3": 119
+        },
+        "nominal_return_counts": {
+          "0": 121,
+          "1": 272,
+          "3": 119
+        },
+        "mean_nominal_return": 1.228515625,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,0,0,0": 512
+        },
+        "joint_counts": {
+          "0,0,0,0;0": 121,
+          "0,0,0,0;3": 119,
+          "0,0,0,0;1": 272
+        }
+      },
+      "compile_seconds": 0.13349891699908767,
+      "execution_seconds": 106.94761737500085,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 28495,
+        "two_qubit_gates": 19402,
+        "operations": {
+          "cx": 19334,
+          "u2": 7533,
+          "tdg": 6828,
+          "t": 6828,
+          "x": 1704,
+          "reset": 604,
+          "u1": 573,
+          "p": 352,
+          "h": 305,
+          "swap": 68,
+          "u3": 64,
+          "ccx": 34,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "frozen"
+    },
+    {
+      "config": {
+        "episodes": 16,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": false,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.0000152586144395,
+      "joint_total_variation": 0.0071088305692654785,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.0,
+        "standard_error": 0.0,
+        "approximate_95_percent_interval": [
+          1.0,
+          1.0
+        ],
+        "return_counts": {
+          "1": 512
+        },
+        "nominal_return_counts": {
+          "1": 512
+        },
+        "mean_nominal_return": 1.0,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,0,0,3": 460,
+          "1,0,0,0": 52
+        },
+        "joint_counts": {
+          "1,0,0,3;1": 460,
+          "1,0,0,0;1": 52
+        }
+      },
+      "compile_seconds": 0.3627935830008937,
+      "execution_seconds": 137.23136025000713,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 36211,
+        "two_qubit_gates": 24010,
+        "operations": {
+          "cx": 23942,
+          "u2": 8973,
+          "tdg": 8396,
+          "t": 8396,
+          "x": 1896,
+          "reset": 732,
+          "h": 593,
+          "u1": 573,
+          "p": 352,
+          "ccx": 98,
+          "swap": 68,
+          "u3": 64,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "no_bootstrap"
+    },
+    {
+      "config": {
+        "episodes": 4,
+        "quit_action": 0,
+        "good_action": 0,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.5478515625,
+      "joint_total_variation": 0.037109375,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.576171875,
+        "standard_error": 0.04021052951495128,
+        "approximate_95_percent_interval": [
+          1.4973592371506954,
+          1.6549845128493046
+        ],
+        "return_counts": {
+          "0": 1,
+          "1": 363,
+          "3": 148
+        },
+        "nominal_return_counts": {
+          "0": 1,
+          "1": 363,
+          "3": 148
+        },
+        "mean_nominal_return": 1.576171875,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,0,3,0": 139,
+          "1,0,0,0": 224,
+          "0,3,3,0": 60,
+          "1,3,3,0": 85,
+          "0,0,3,0": 3,
+          "0,0,0,0": 1
+        },
+        "joint_counts": {
+          "1,0,3,0;1": 139,
+          "1,0,0,0;1": 224,
+          "0,3,3,0;3": 60,
+          "1,3,3,0;3": 85,
+          "0,0,3,0;3": 3,
+          "0,0,0,0;0": 1
+        }
+      },
+      "compile_seconds": 0.11372945900075138,
+      "execution_seconds": 52.421499165997375,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 13939,
+        "two_qubit_gates": 8930,
+        "operations": {
+          "cx": 8910,
+          "tdg": 3228,
+          "t": 3228,
+          "u2": 3053,
+          "x": 676,
+          "u1": 293,
+          "reset": 204,
+          "h": 193,
+          "p": 88,
+          "ccx": 26,
+          "swap": 20,
+          "measure": 18,
+          "u3": 8
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "permutation"
+    },
+    {
+      "config": {
+        "episodes": 4,
+        "quit_action": 1,
+        "good_action": 0,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.5478515625,
+      "joint_total_variation": 0.03125,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.59375,
+        "standard_error": 0.04042244967066804,
+        "approximate_95_percent_interval": [
+          1.5145219986454905,
+          1.6729780013545095
+        ],
+        "return_counts": {
+          "1": 360,
+          "3": 152
+        },
+        "nominal_return_counts": {
+          "1": 360,
+          "3": 152
+        },
+        "mean_nominal_return": 1.59375,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,1,0,0": 228,
+          "3,1,3,0": 98,
+          "3,0,3,0": 54,
+          "0,1,3,0": 127,
+          "0,0,3,0": 3,
+          "0,0,0,0": 2
+        },
+        "joint_counts": {
+          "0,1,0,0;1": 228,
+          "3,1,3,0;3": 98,
+          "3,0,3,0;3": 54,
+          "0,1,3,0;1": 127,
+          "0,0,3,0;1": 3,
+          "0,0,0,0;1": 2
+        }
+      },
+      "compile_seconds": 0.1104381250042934,
+      "execution_seconds": 52.41735187500308,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 13939,
+        "two_qubit_gates": 8930,
+        "operations": {
+          "cx": 8910,
+          "tdg": 3228,
+          "t": 3228,
+          "u2": 3053,
+          "x": 694,
+          "u1": 285,
+          "reset": 204,
+          "h": 193,
+          "p": 88,
+          "ccx": 26,
+          "swap": 20,
+          "measure": 18,
+          "u3": 16
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "permutation"
+    },
+    {
+      "config": {
+        "episodes": 4,
+        "quit_action": 1,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "kind": "ideal simulation",
+      "exact_mean_return": 1.5478515625,
+      "joint_total_variation": 0.0634765625,
+      "summary": {
+        "shots": 512,
+        "mean_return": 1.50390625,
+        "standard_error": 0.03870733535893318,
+        "approximate_95_percent_interval": [
+          1.428039872696491,
+          1.579772627303509
+        ],
+        "return_counts": {
+          "0": 2,
+          "1": 380,
+          "3": 130
+        },
+        "nominal_return_counts": {
+          "0": 2,
+          "1": 380,
+          "3": 130
+        },
+        "mean_nominal_return": 1.50390625,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,1,0,0": 266,
+          "3,1,0,3": 75,
+          "0,1,0,3": 112,
+          "0,0,0,3": 5,
+          "3,0,0,3": 51,
+          "0,0,0,0": 3
+        },
+        "joint_counts": {
+          "0,1,0,0;1": 266,
+          "3,1,0,3;3": 75,
+          "0,1,0,3;1": 112,
+          "0,0,0,3;1": 2,
+          "3,0,0,3;3": 51,
+          "0,0,0,0;0": 2,
+          "0,0,0,3;3": 3,
+          "0,0,0,0;3": 1
+        }
+      },
+      "compile_seconds": 0.11233379099576268,
+      "execution_seconds": 52.4617733329942,
+      "host_training_feedback_calls": 0,
+      "sampler_submissions": 1,
+      "simulator_method": "matrix_product_state",
+      "seed": 1729,
+      "noise": null,
+      "resources": {
+        "width": 19,
+        "active_qubits": 19,
+        "active_qubit_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "depth": 13939,
+        "two_qubit_gates": 8930,
+        "operations": {
+          "cx": 8910,
+          "tdg": 3228,
+          "t": 3228,
+          "u2": 3053,
+          "x": 682,
+          "u1": 285,
+          "reset": 204,
+          "h": 193,
+          "p": 96,
+          "ccx": 26,
+          "swap": 20,
+          "measure": 18,
+          "u3": 8
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "series": "permutation"
+    }
+  ],
+  "noise": [],
+  "limitations": [
+    "No real hardware, quantum speedup, or GPU benchmark established.",
+    "Noise scenarios omit unmodeled crosstalk and leakage.",
+    "Confidence intervals are normal approximations over independent shots.",
+    "Frozen/no-bootstrap controls differ in gate count; noise comparisons are descriptive and not matched-duration causal estimates.",
+    "Full FakeTorino calibration-noise baseline stopped without results; four-episode full-noise condition not run.",
+    "Memory sensitivity omits gate depolarization. Its 64-shot scenarios cannot resolve small differences between memory exposure settings.",
+    "The initial combined runner's heavy native noise stage was interrupted; the separate bounded runner supplies completed noise evidence.",
+    "No matched-duration noisy ablation, current live calibration, CPU/GPU speed comparison, or real QPU experiment was performed."
+  ],
+  "ibm_profiles": [
+    {
+      "backend": "fake_torino",
+      "source": "bundled FakeTorino snapshot; no live hardware queried",
+      "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+      "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "compile_seconds": 4.796625250004581,
+      "instruction_compatible": true,
+      "unsupported_instructions": [],
+      "duration_lower_bound_seconds": 0.0002936519999999832,
+      "missing_instruction_durations": [],
+      "duration_limitation": "No controller latency or server-side additions modeled.",
+      "resources": {
+        "width": 133,
+        "active_qubits": 20,
+        "active_qubit_indices": [
+          11,
+          12,
+          17,
+          18,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "depth": 7684,
+        "two_qubit_gates": 3377,
+        "operations": {
+          "sx": 6823,
+          "rz": 3932,
+          "cz": 3377,
+          "x": 42,
+          "reset": 28,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "episodes": 0
+    },
+    {
+      "backend": "fake_torino",
+      "source": "bundled FakeTorino snapshot; no live hardware queried",
+      "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+      "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "compile_seconds": 5.033461292012362,
+      "instruction_compatible": true,
+      "unsupported_instructions": [],
+      "duration_lower_bound_seconds": 0.000868115999999813,
+      "missing_instruction_durations": [],
+      "duration_limitation": "No controller latency or server-side additions modeled.",
+      "resources": {
+        "width": 133,
+        "active_qubits": 22,
+        "active_qubit_indices": [
+          17,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "depth": 22907,
+        "two_qubit_gates": 11301,
+        "operations": {
+          "sx": 22698,
+          "rz": 11773,
+          "cz": 11301,
+          "x": 87,
+          "reset": 72,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "episodes": 1
+    },
+    {
+      "backend": "fake_torino",
+      "source": "bundled FakeTorino snapshot; no live hardware queried",
+      "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+      "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "compile_seconds": 5.601954708996345,
+      "instruction_compatible": true,
+      "unsupported_instructions": [],
+      "duration_lower_bound_seconds": 0.0026820320000019117,
+      "missing_instruction_durations": [],
+      "duration_limitation": "No controller latency or server-side additions modeled.",
+      "resources": {
+        "width": 133,
+        "active_qubits": 22,
+        "active_qubit_indices": [
+          18,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "depth": 70780,
+        "two_qubit_gates": 35695,
+        "operations": {
+          "sx": 71616,
+          "cz": 35695,
+          "rz": 35505,
+          "x": 220,
+          "reset": 204,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "episodes": 4
+    },
+    {
+      "backend": "fake_torino",
+      "source": "bundled FakeTorino snapshot; no live hardware queried",
+      "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+      "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "compile_seconds": 7.924087916006101,
+      "instruction_compatible": true,
+      "unsupported_instructions": [],
+      "duration_lower_bound_seconds": 0.009788596000001554,
+      "missing_instruction_durations": [],
+      "duration_limitation": "No controller latency or server-side additions modeled.",
+      "resources": {
+        "width": 133,
+        "active_qubits": 22,
+        "active_qubit_indices": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          17,
+          18,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "depth": 260308,
+        "two_qubit_gates": 132702,
+        "operations": {
+          "sx": 266002,
+          "cz": 132702,
+          "rz": 130606,
+          "x": 752,
+          "reset": 732,
+          "measure": 18
+        }
+      },
+      "versions": {
+        "python": "3.12.11",
+        "qiskit": "2.6.1",
+        "qiskit-aer": "0.18.2",
+        "qiskit-ibm-runtime": "0.51.0",
+        "numpy": "2.5.4"
+      },
+      "episodes": 16
+    }
+  ],
+  "noise_sensitivity": {
+    "scope": "Simulated sensitivity; memory profile omits gate depolarization.",
+    "shots_per_condition": 64,
+    "timeout_seconds": 150,
+    "conditions": [
+      {
+        "profile": "memory",
+        "episodes": 0,
+        "memory_delay_us": 0,
+        "status": "completed",
+        "result": {
+          "counts": {
+            "001000110000000000": 26,
+            "111110001110000000": 1,
+            "111110001100000000": 11,
+            "001100001100000000": 13,
+            "001001110000000000": 1,
+            "001000110000001000": 1,
+            "001000010000000000": 1,
+            "001000110010000000": 2,
+            "101000110000000000": 1,
+            "111110001100000010": 1,
+            "001100001100000100": 1,
+            "111010001100000000": 1,
+            "110110001100000000": 1,
+            "001000110001000000": 1,
+            "001000110000100000": 1,
+            "001000110100000000": 1
+          },
+          "compile_seconds": 0.0251594169967575,
+          "execution_seconds": 0.94350162500632,
+          "host_training_feedback_calls": 0,
+          "sampler_submissions": 1,
+          "simulator_method": "matrix_product_state",
+          "seed": 1729,
+          "noise": {
+            "one_qubit_error": 0.0,
+            "two_qubit_error": 0.0,
+            "reset_failure": 0.001,
+            "readout_error": 0.01,
+            "t1_us": 200.0,
+            "t2_us": 150.0,
+            "memory_delay_us": 0.0
+          },
+          "resources": {
+            "width": 19,
+            "active_qubits": 19,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "depth": 2656,
+            "two_qubit_gates": 1022,
+            "operations": {
+              "rz": 2366,
+              "cx": 1022,
+              "sx": 558,
+              "x": 356,
+              "reset": 28,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          },
+          "config": {
+            "episodes": 0,
+            "quit_action": 0,
+            "good_action": 1,
+            "learning_enabled": true,
+            "bootstrap_enabled": true,
+            "memory_exposure": false
+          },
+          "summary": {
+            "shots": 64,
+            "mean_return": 1.296875,
+            "standard_error": 0.13851481121738318,
+            "approximate_95_percent_interval": [
+              1.025385970013929,
+              1.568364029986071
+            ],
+            "return_counts": {
+              "0": 15,
+              "1": 32,
+              "3": 17
+            },
+            "nominal_return_counts": {
+              "0": 15,
+              "1": 34,
+              "3": 15
+            },
+            "mean_nominal_return": 1.234375,
+            "trajectory_agreement": 0.90625,
+            "q_counts": {
+              "0,0,0,0": 56,
+              "0,0,0,2": 3,
+              "0,2,0,0": 1,
+              "2,0,0,0": 1,
+              "0,1,0,0": 1,
+              "0,0,0,1": 1,
+              "0,0,2,0": 1
+            },
+            "joint_counts": {
+              "0,0,0,0;1": 27,
+              "0,0,0,2;3": 1,
+              "0,0,0,0;3": 15,
+              "0,0,0,0;0": 14,
+              "0,2,0,0;1": 1,
+              "0,0,0,2;1": 2,
+              "2,0,0,0;3": 1,
+              "0,1,0,0;0": 1,
+              "0,0,0,1;1": 1,
+              "0,0,2,0;1": 1
+            }
+          }
+        }
+      },
+      {
+        "profile": "memory",
+        "episodes": 4,
+        "memory_delay_us": 0,
+        "status": "completed",
+        "result": {
+          "counts": {
+            "001000110011000001": 10,
+            "101001010000000001": 1,
+            "001000110000000001": 21,
+            "001000110000000000": 2,
+            "001000110011000000": 1,
+            "111110001111001101": 10,
+            "000000110000000001": 1,
+            "101110001111001101": 1,
+            "101000110011000001": 1,
+            "001100010111000001": 1,
+            "111110001111001001": 2,
+            "111110001111001100": 5,
+            "111000110011000001": 1,
+            "001100110011000001": 1,
+            "001010110000000001": 1,
+            "001000110000010001": 1,
+            "001000110000001001": 1,
+            "001000110011000011": 1,
+            "001000110011001101": 1,
+            "110110001111001100": 1
+          },
+          "compile_seconds": 0.0805511250073323,
+          "execution_seconds": 11.791243874991778,
+          "host_training_feedback_calls": 0,
+          "sampler_submissions": 1,
+          "simulator_method": "matrix_product_state",
+          "seed": 1729,
+          "noise": {
+            "one_qubit_error": 0.0,
+            "two_qubit_error": 0.0,
+            "reset_failure": 0.001,
+            "readout_error": 0.01,
+            "t1_us": 200.0,
+            "t2_us": 150.0,
+            "memory_delay_us": 0.0
+          },
+          "resources": {
+            "width": 19,
+            "active_qubits": 19,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "depth": 24779,
+            "two_qubit_gates": 9686,
+            "operations": {
+              "rz": 22126,
+              "cx": 9686,
+              "sx": 5182,
+              "x": 3172,
+              "reset": 204,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          },
+          "config": {
+            "episodes": 4,
+            "quit_action": 0,
+            "good_action": 1,
+            "learning_enabled": true,
+            "bootstrap_enabled": true,
+            "memory_exposure": false
+          },
+          "summary": {
+            "shots": 64,
+            "mean_return": 1.6875,
+            "standard_error": 0.12769903543407699,
+            "approximate_95_percent_interval": [
+              1.4372098905492092,
+              1.9377901094507908
+            ],
+            "return_counts": {
+              "0": 1,
+              "1": 41,
+              "2": 1,
+              "3": 19,
+              "4": 2
+            },
+            "nominal_return_counts": {
+              "0": 1,
+              "1": 44,
+              "3": 19
+            },
+            "mean_nominal_return": 1.578125,
+            "trajectory_agreement": 0.875,
+            "q_counts": {
+              "1,0,0,3": 14,
+              "1,0,0,0": 24,
+              "0,0,0,0": 2,
+              "0,0,0,3": 1,
+              "1,3,0,3": 12,
+              "1,2,0,3": 2,
+              "0,3,0,3": 6,
+              "1,0,1,0": 1,
+              "1,2,0,0": 1,
+              "3,0,0,3": 1
+            },
+            "joint_counts": {
+              "1,0,0,3;1": 11,
+              "1,0,0,0;4": 1,
+              "1,0,0,0;1": 23,
+              "0,0,0,0;1": 2,
+              "0,0,0,3;1": 1,
+              "1,3,0,3;3": 10,
+              "1,3,0,3;2": 1,
+              "1,0,0,3;3": 1,
+              "1,0,0,3;0": 1,
+              "1,2,0,3;3": 2,
+              "0,3,0,3;3": 6,
+              "1,0,0,3;4": 1,
+              "1,0,1,0;1": 1,
+              "1,2,0,0;1": 1,
+              "3,0,0,3;1": 1,
+              "1,3,0,3;1": 1
+            }
+          }
+        }
+      },
+      {
+        "profile": "memory",
+        "episodes": 16,
+        "memory_delay_us": 0,
+        "status": "completed",
+        "result": {
+          "counts": {
+            "111010001111001101": 1,
+            "111110001111001101": 38,
+            "001110001111001101": 1,
+            "111110001101001101": 1,
+            "001000110011000001": 4,
+            "001000110000000001": 9,
+            "111110001111001111": 1,
+            "111110001100001101": 1,
+            "001000100011000001": 1,
+            "011000110011000001": 1,
+            "001000110011000000": 1,
+            "111110001111001100": 1,
+            "111111001111001101": 1,
+            "111110001111000101": 1,
+            "011110001111001101": 1,
+            "101110001111001101": 1
+          },
+          "compile_seconds": 0.36685687499993946,
+          "execution_seconds": 35.2698409579898,
+          "host_training_feedback_calls": 0,
+          "sampler_submissions": 1,
+          "simulator_method": "matrix_product_state",
+          "seed": 1729,
+          "noise": {
+            "one_qubit_error": 0.0,
+            "two_qubit_error": 0.0,
+            "reset_failure": 0.001,
+            "readout_error": 0.01,
+            "t1_us": 200.0,
+            "t2_us": 150.0,
+            "memory_delay_us": 0.0
+          },
+          "resources": {
+            "width": 19,
+            "active_qubits": 19,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "depth": 91187,
+            "two_qubit_gates": 35678,
+            "operations": {
+              "rz": 81406,
+              "cx": 35678,
+              "sx": 19054,
+              "x": 11620,
+              "reset": 732,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          },
+          "config": {
+            "episodes": 16,
+            "quit_action": 0,
+            "good_action": 1,
+            "learning_enabled": true,
+            "bootstrap_enabled": true,
+            "memory_exposure": false
+          },
+          "summary": {
+            "shots": 64,
+            "mean_return": 2.453125,
+            "standard_error": 0.12184447114584036,
+            "approximate_95_percent_interval": [
+              2.2143098365541527,
+              2.6919401634458473
+            ],
+            "return_counts": {
+              "0": 1,
+              "1": 16,
+              "2": 2,
+              "3": 44,
+              "5": 1
+            },
+            "nominal_return_counts": {
+              "1": 16,
+              "3": 48
+            },
+            "mean_nominal_return": 2.5,
+            "trajectory_agreement": 0.890625,
+            "q_counts": {
+              "1,3,0,3": 43,
+              "1,3,0,1": 1,
+              "1,0,0,3": 6,
+              "1,0,0,0": 9,
+              "3,3,0,3": 1,
+              "1,3,0,0": 1,
+              "0,0,0,3": 1,
+              "0,3,0,3": 1,
+              "1,1,0,3": 1
+            },
+            "joint_counts": {
+              "1,3,0,3;3": 39,
+              "1,3,0,3;0": 1,
+              "1,3,0,1;3": 1,
+              "1,0,0,3;1": 5,
+              "1,0,0,0;1": 9,
+              "3,3,0,3;3": 1,
+              "1,3,0,0;3": 1,
+              "1,0,0,3;2": 1,
+              "0,0,0,3;1": 1,
+              "0,3,0,3;3": 1,
+              "1,3,0,3;5": 1,
+              "1,1,0,3;3": 1,
+              "1,3,0,3;1": 1,
+              "1,3,0,3;2": 1
+            }
+          }
+        }
+      },
+      {
+        "profile": "memory",
+        "episodes": 16,
+        "memory_delay_us": 1,
+        "status": "completed",
+        "result": {
+          "counts": {
+            "111110001111001101": 38,
+            "111110001111001100": 3,
+            "001000110011000001": 3,
+            "111110001111000101": 1,
+            "001000110000000001": 3,
+            "101000110000100001": 1,
+            "111110001111001001": 3,
+            "001000010011000001": 1,
+            "111110001111101101": 1,
+            "111110001110001101": 2,
+            "110110001111001100": 1,
+            "111110001101001101": 1,
+            "001100001100111100": 1,
+            "111110001111001000": 1,
+            "001000110000000000": 2,
+            "111110101111001101": 1,
+            "111110000111001001": 1
+          },
+          "compile_seconds": 0.16745466699649114,
+          "execution_seconds": 32.919528915997944,
+          "host_training_feedback_calls": 0,
+          "sampler_submissions": 1,
+          "simulator_method": "matrix_product_state",
+          "seed": 1729,
+          "noise": {
+            "one_qubit_error": 0.0,
+            "two_qubit_error": 0.0,
+            "reset_failure": 0.001,
+            "readout_error": 0.01,
+            "t1_us": 200.0,
+            "t2_us": 150.0,
+            "memory_delay_us": 1.0
+          },
+          "resources": {
+            "width": 19,
+            "active_qubits": 19,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "depth": 91187,
+            "two_qubit_gates": 35678,
+            "operations": {
+              "rz": 81406,
+              "cx": 35678,
+              "sx": 19054,
+              "x": 11620,
+              "reset": 732,
+              "id": 272,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          },
+          "config": {
+            "episodes": 16,
+            "quit_action": 0,
+            "good_action": 1,
+            "learning_enabled": true,
+            "bootstrap_enabled": true,
+            "memory_exposure": true
+          },
+          "summary": {
+            "shots": 64,
+            "mean_return": 2.671875,
+            "standard_error": 0.10459361906354289,
+            "approximate_95_percent_interval": [
+              2.466871506635456,
+              2.876878493364544
+            ],
+            "return_counts": {
+              "0": 2,
+              "1": 8,
+              "3": 53,
+              "4": 1
+            },
+            "nominal_return_counts": {
+              "0": 1,
+              "1": 10,
+              "3": 53
+            },
+            "mean_nominal_return": 2.640625,
+            "trajectory_agreement": 0.921875,
+            "q_counts": {
+              "1,3,0,3": 39,
+              "0,3,0,3": 4,
+              "1,0,0,3": 4,
+              "1,1,0,3": 1,
+              "1,0,0,0": 3,
+              "1,0,2,0": 1,
+              "1,2,0,3": 4,
+              "1,3,2,3": 1,
+              "1,3,0,2": 2,
+              "1,3,0,1": 1,
+              "0,3,3,0": 1,
+              "0,2,0,3": 1,
+              "0,0,0,0": 2
+            },
+            "joint_counts": {
+              "1,3,0,3;3": 38,
+              "0,3,0,3;3": 4,
+              "1,0,0,3;1": 3,
+              "1,1,0,3;3": 1,
+              "1,0,0,0;1": 3,
+              "1,0,2,0;3": 1,
+              "1,2,0,3;3": 4,
+              "1,0,0,3;0": 1,
+              "1,3,2,3;3": 1,
+              "1,3,0,2;3": 2,
+              "1,3,0,1;3": 1,
+              "0,3,3,0;0": 1,
+              "0,2,0,3;3": 1,
+              "0,0,0,0;1": 2,
+              "1,3,0,3;4": 1
+            }
+          }
+        }
+      }
+    ]
+  },
+  "target_pilots": {
+    "k0_ideal": {
+      "config": {
+        "episodes": 0,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "assessment": {
+        "counts": {
+          "111110001100000000": 13,
+          "001000110000000000": 12,
+          "001100001100000000": 7
+        },
+        "shots": 32,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 0.7447640000027604,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "63c609dfa305495e5af188a8a44aea5f3cc734086c58cd93b781274f6597609c",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_torino",
+          "source": "bundled FakeTorino snapshot; no live hardware queried",
+          "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+          "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+          "compile_seconds": 4.882620040996699,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.0002936519999999832,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 133,
+            "active_qubits": 20,
+            "active_qubit_indices": [
+              11,
+              12,
+              17,
+              18,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              36,
+              37,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52
+            ],
+            "depth": 7684,
+            "two_qubit_gates": 3377,
+            "operations": {
+              "sx": 6823,
+              "rz": 3932,
+              "cz": 3377,
+              "x": 42,
+              "reset": 28,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 133,
+          "active_qubits": 20,
+          "active_qubit_indices": [
+            11,
+            12,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "depth": 7684,
+          "two_qubit_gates": 3377,
+          "operations": {
+            "sx": 6823,
+            "rz": 3932,
+            "cz": 3377,
+            "x": 42,
+            "reset": 28,
+            "measure": 18
+          }
+        }
+      },
+      "summary": {
+        "shots": 32,
+        "mean_return": 1.59375,
+        "standard_error": 0.21932528041480365,
+        "approximate_95_percent_interval": [
+          1.1638724503869848,
+          2.023627549613015
+        ],
+        "return_counts": {
+          "0": 7,
+          "1": 12,
+          "3": 13
+        },
+        "nominal_return_counts": {
+          "0": 7,
+          "1": 12,
+          "3": 13
+        },
+        "mean_nominal_return": 1.59375,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "0,0,0,0": 32
+        },
+        "joint_counts": {
+          "0,0,0,0;3": 13,
+          "0,0,0,0;1": 12,
+          "0,0,0,0;0": 7
+        }
+      }
+    },
+    "k0_noisy_timeout": {
+      "config": {
+        "episodes": 0,
+        "shots": 32,
+        "seed": 1729,
+        "noisy": true
+      },
+      "status": "timed_out_without_result",
+      "backend_snapshot": "FakeTorino bundled snapshot",
+      "backend_snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "runtime_limit_seconds": 180,
+      "observed_runtime": "The noisy Sampler call exceeded 60 seconds and was stopped before the 180-second cap.",
+      "counts": null,
+      "summary": null,
+      "interpretation": "No noisy outcome was collected. This is not a failed measurement and provides no evidence about noisy-task performance."
+    },
+    "k4_ideal": {
+      "config": {
+        "episodes": 4,
+        "quit_action": 0,
+        "good_action": 1,
+        "learning_enabled": true,
+        "bootstrap_enabled": true,
+        "memory_exposure": false
+      },
+      "assessment": {
+        "counts": {
+          "001000110011000001": 7,
+          "001000110000000001": 14,
+          "111110001111001100": 4,
+          "111110001111001101": 7
+        },
+        "shots": 32,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 9.598490582997329,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "8ecee8490c633dac989a4269b8ad7e1d5d184e7e060a8697e21f2fd07b81d31a",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_torino",
+          "source": "bundled FakeTorino snapshot; no live hardware queried",
+          "snapshot_last_update": "2025-02-26 15:26:08-05:00",
+          "snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+          "compile_seconds": 8.628616000001784,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.0026820320000019117,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 133,
+            "active_qubits": 22,
+            "active_qubit_indices": [
+              18,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              35,
+              36,
+              37,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52
+            ],
+            "depth": 70780,
+            "two_qubit_gates": 35695,
+            "operations": {
+              "sx": 71616,
+              "cz": 35695,
+              "rz": 35505,
+              "x": 220,
+              "reset": 204,
+              "measure": 18
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 133,
+          "active_qubits": 22,
+          "active_qubit_indices": [
+            18,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            37,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "depth": 70780,
+          "two_qubit_gates": 35695,
+          "operations": {
+            "sx": 71616,
+            "cz": 35695,
+            "rz": 35505,
+            "x": 220,
+            "reset": 204,
+            "measure": 18
+          }
+        }
+      },
+      "summary": {
+        "shots": 32,
+        "mean_return": 1.6875,
+        "standard_error": 0.17061026611322605,
+        "approximate_95_percent_interval": [
+          1.3531038784180769,
+          2.021896121581923
+        ],
+        "return_counts": {
+          "1": 21,
+          "3": 11
+        },
+        "nominal_return_counts": {
+          "1": 21,
+          "3": 11
+        },
+        "mean_nominal_return": 1.6875,
+        "trajectory_agreement": 1.0,
+        "q_counts": {
+          "1,0,0,3": 7,
+          "1,0,0,0": 14,
+          "0,3,0,3": 4,
+          "1,3,0,3": 7
+        },
+        "joint_counts": {
+          "1,0,0,3;1": 7,
+          "1,0,0,0;1": 14,
+          "0,3,0,3;3": 4,
+          "1,3,0,3;3": 7
+        }
+      }
+    },
+    "k4_noisy_not_run": {
+      "config": {
+        "episodes": 4,
+        "shots": 32,
+        "seed": 1729,
+        "noisy": true
+      },
+      "status": "not_run",
+      "backend_snapshot": "FakeTorino bundled snapshot",
+      "backend_snapshot_properties_sha256": "442ff82d4e3a03f334b793324095852c2090b6e31c1016ea101df66351f28304",
+      "reason": "The K=0 full-calibration-noise run exceeded the runtime budget. The K=4 full-noise run was omitted to bound simulator time.",
+      "counts": null,
+      "summary": null,
+      "interpretation": "Full-calibration-noise behavior for K=4 remains unvalidated."
+    }
+  },
+  "source_sha256_at_archive": {
+    "src/qpu_rl/__init__.py": "67c93ee21faf5812cf397cd85fa94670a715b62205af1cb1fafa7524e2aa96fa",
+    "src/qpu_rl/__main__.py": "f94db6d0815adb08dc404e96da01ac1891cf484ae8939e1305e8a4505b34ab7b",
+    "src/qpu_rl/circuit.py": "948164eed1d3c098fc5b13ae0a7ef7daa25d4ec241656147660739d962879ed3",
+    "src/qpu_rl/environment.py": "c5b5c450266083d8802b571089c5255c2a064a5c48ced0cf660c29ded39230f7",
+    "src/qpu_rl/execution.py": "af382530fc349c5e7b012be82874ed563a76f46a8f081067a8639ded7af555d3",
+    "src/qpu_rl/learner.py": "9bdfa47ae31c5cb90ae1616d6dd83a597e69268380c53870aeb9d8e8aee73143",
+    "src/qpu_rl/reference.py": "ee0ea59c716d5738c15ea165cbbd32816d9779c9b270022607fb152bb745ae02",
+    "src/qpu_rl/target_validation.py": "b991e5eeaec24b6db2675272d6a859b0ab598e9f84992e76d081bfe8076cd356",
+    "uv.lock": "cf9719d064f2a93ec5306c7a25feb11c3341cc5eded894917a28f90f0e0e938d"
+  },
+  "validation": {
+    "nonintegration_pytest": "99 passed in 40.97 seconds",
+    "integration": "All seven final cases passed across runs. The first six sampled cases passed; two shortened control cases and the memory check were then separately rerun after test-only changes.",
+    "statistical_integration_bound": "99 percent Weissman total variation bound",
+    "browser_preview": "Local file preview blocked by browser URL policy.",
+    "images": "Logo, update equation, and learning figure inspected as PNGs."
+  },
+  "preliminary_native_noise": []
+}

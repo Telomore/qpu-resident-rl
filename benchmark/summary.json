@@ -1,0 +1,1725 @@
+{
+  "created_at_utc": "2026-12-02T13:42:56.998497+00:00",
+  "shots": 1024,
+  "seed": 1729,
+  "machine": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "python_version": "3.12.11"
+  },
+  "jax_info": {
+    "version": "0.12.1",
+    "backend": "cpu",
+    "devices": [
+      "cpu:0"
+    ]
+  },
+  "aer_info": {
+    "versions": {
+      "qiskit": "2.6.1",
+      "qiskit_aer": "0.18.2",
+      "qiskit_ibm_runtime": "0.51.0"
+    },
+    "noisy_snapshot_backend": "fake_fez",
+    "optimization_level": 3
+  },
+  "ibm_info": {
+    "backend": "ibm_fez",
+    "usage_before": {
+      "usage_consumed_seconds": 249,
+      "usage_consumed_ru": 3.974494,
+      "usage_remaining_seconds": 351
+    },
+    "usage_after": {
+      "usage_consumed_seconds": 270,
+      "usage_consumed_ru": 4.210351,
+      "usage_remaining_seconds": 330
+    },
+    "total_qpu_usage_delta_s": 21.0,
+    "total_circuits_exec_s": 2.02693632
+  },
+  "causal_learning_gains": {
+    "n2_k2_minus_n2_k0": {
+      "exact": 0.703125,
+      "jax_cpu": 0.7021484375,
+      "aer_ideal": 0.693359375,
+      "aer_noisy_fake_fez": 0.6044921875,
+      "ibm_qpu": 0.44140625
+    },
+    "n2_k4_minus_n2_k4_frozen": {
+      "exact": 0.7470703125,
+      "jax_cpu": 0.7421875,
+      "aer_ideal": 0.740234375,
+      "aer_noisy_fake_fez": 0.6064453125,
+      "ibm_qpu": 0.296875
+    },
+    "n2_k4_minus_n2_k0": {
+      "exact": 0.7470703125,
+      "jax_cpu": 0.7421875,
+      "aer_ideal": 0.7275390625,
+      "aer_noisy_fake_fez": 0.640625,
+      "ibm_qpu": 0.3720703125
+    },
+    "n3_k2_minus_n3_k0": {
+      "exact": 0.703125,
+      "jax_cpu": 0.6904296875,
+      "aer_ideal": 0.7119140625,
+      "aer_noisy_fake_fez": 0.478515625,
+      "ibm_qpu": 0.1357421875
+    }
+  },
+  "conditions": [
+    {
+      "condition": {
+        "condition_id": "n2_k0",
+        "label": "N=2, K=0 (baseline)",
+        "system_qubits": 2,
+        "episodes": 0,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "1/4",
+        "global_fidelity": 0.25,
+        "all_edges_correct_exact": "0",
+        "all_edges_correct": 0.0,
+        "mean_edge_correct": 0.0,
+        "per_edge_correct": [
+          0.0
+        ],
+        "good_actions": [
+          1
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 4,
+          "active_qubits": 3,
+          "depth": 8,
+          "size": 12,
+          "cz_count": 0,
+          "reset_count": 2,
+          "measure_count": 3,
+          "ops": {
+            "measure": 3,
+            "reset": 2,
+            "h": 2,
+            "x": 2,
+            "ccx": 1,
+            "mcphase": 1,
+            "cx": 1
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 3,
+          "depth": 68,
+          "size": 99,
+          "cz_count": 16,
+          "reset_count": 2,
+          "measure_count": 3,
+          "ops": {
+            "sx": 39,
+            "rz": 37,
+            "cz": 16,
+            "measure": 3,
+            "reset": 2,
+            "x": 2
+          },
+          "serial_instruction_duration_sum_us": 10.176000000000009
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 3,
+          "depth": 69,
+          "size": 99,
+          "cz_count": 16,
+          "reset_count": 2,
+          "measure_count": 3,
+          "ops": {
+            "sx": 39,
+            "rz": 37,
+            "cz": 16,
+            "measure": 3,
+            "reset": 2,
+            "x": 2
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "b5af36a712fd6c6f7b4e1b8fddf5f0c3b034a8879e8d7eb8e904ee59b3160660",
+          "transpiled_fake_fez_qasm3_sha256": "5017edfe210ea9791d652cc68e812e8eb3689bd51f243ebdc2cee6125f924cd1"
+        },
+        "circuit_build_s": 0.0001432499848306179,
+        "fake_fez_transpile_s": 0.02905474998988211,
+        "live_ibm_transpile_s": 1.118862416013144
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.25390625,
+          "fidelity_wilson_95_percent_interval": [
+            0.22820173108428668,
+            0.28145027246665966
+          ],
+          "global_target_projection_successes": 260,
+          "mean_correct_edge_policy_fraction": 0.0,
+          "all_edge_policies_correct_fraction": 0.0,
+          "edge_correct_policy_fractions": [
+            0.0
+          ],
+          "abs_error_vs_exact_fidelity": 0.00390625
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.20816095802001655,
+          "estimated_jit_compile_s": 0.20809537498280406,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 6.558303721249104e-05,
+          "warm_exec_mean_s": 6.593000143766403e-05,
+          "warm_exec_min_s": 5.4708041716367006e-05,
+          "warm_exec_max_s": 0.00010375003330409527,
+          "warm_us_per_shot": 0.06404593477782328,
+          "warm_learners_per_second": 15613793.497885877
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.2705078125,
+          "fidelity_wilson_95_percent_interval": [
+            0.24419476000060866,
+            0.29853627505682134
+          ],
+          "global_target_projection_successes": 277,
+          "mean_correct_edge_policy_fraction": 0.0,
+          "all_edge_policies_correct_fraction": 0.0,
+          "ideal_fidelity_implied_by_measured_policy": 0.25,
+          "edge_correct_policy_fractions": [
+            0.0
+          ],
+          "confidence_state_counts": [
+            [
+              1024,
+              0
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0205078125
+        },
+        "timing": {
+          "first_exec_s": 0.00681345904013142,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.0021040000137872994,
+          "warm_exec_mean_s": 0.0028833333984948696,
+          "warm_exec_min_s": 0.0017154579982161522,
+          "warm_exec_max_s": 0.004777707974426448,
+          "warm_us_per_shot": 2.0546875134641596,
+          "warm_learners_per_second": 486692.0120198819
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.2548828125,
+          "fidelity_wilson_95_percent_interval": [
+            0.2291411216991905,
+            0.28245670723449007
+          ],
+          "global_target_projection_successes": 261,
+          "mean_correct_edge_policy_fraction": 0.0244140625,
+          "all_edge_policies_correct_fraction": 0.0244140625,
+          "ideal_fidelity_implied_by_measured_policy": 0.268310546875,
+          "edge_correct_policy_fractions": [
+            0.0244140625
+          ],
+          "confidence_state_counts": [
+            [
+              999,
+              25
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0048828125
+        },
+        "timing": {
+          "first_exec_s": 0.8426432080450468,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.8618664579698816,
+          "warm_exec_mean_s": 0.8145630553287143,
+          "warm_exec_min_s": 0.7046909580240026,
+          "warm_exec_max_s": 0.8771317499922588,
+          "warm_us_per_shot": 841.6664628612125,
+          "warm_learners_per_second": 1188.1190995783993
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81onvm9nnc73d88qfg",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.265625,
+          "fidelity_wilson_95_percent_interval": [
+            0.23948583663841636,
+            0.293516071505342
+          ],
+          "global_target_projection_successes": 272,
+          "mean_correct_edge_policy_fraction": 0.0478515625,
+          "all_edge_policies_correct_fraction": 0.0478515625,
+          "ideal_fidelity_implied_by_measured_policy": 0.285888671875,
+          "edge_correct_policy_fractions": [
+            0.0478515625
+          ],
+          "confidence_state_counts": [
+            [
+              975,
+              49
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.015625
+        },
+        "timing": {
+          "submit_to_done_wall_s": 7.442798333999235,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7268.357748046128,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.26814899200000003,
+          "circuits_exec_us_per_shot": 261.86425,
+          "circuits_exec_learners_per_second": 3818.7725128573293,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033337
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n2_k1",
+        "label": "N=2, K=1",
+        "system_qubits": 2,
+        "episodes": 1,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "13/16",
+        "global_fidelity": 0.8125,
+        "all_edges_correct_exact": "3/4",
+        "all_edges_correct": 0.75,
+        "mean_edge_correct": 0.75,
+        "per_edge_correct": [
+          0.75
+        ],
+        "good_actions": [
+          1
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 4,
+          "active_qubits": 4,
+          "depth": 17,
+          "size": 29,
+          "cz_count": 0,
+          "reset_count": 8,
+          "measure_count": 3,
+          "ops": {
+            "reset": 8,
+            "x": 6,
+            "h": 4,
+            "cx": 3,
+            "measure": 3,
+            "ccx": 2,
+            "mcphase": 2,
+            "ccx_o0": 1
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 169,
+          "size": 265,
+          "cz_count": 45,
+          "reset_count": 8,
+          "measure_count": 3,
+          "ops": {
+            "sx": 108,
+            "rz": 96,
+            "cz": 45,
+            "reset": 8,
+            "x": 5,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": 23.843999999999962
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 169,
+          "size": 262,
+          "cz_count": 45,
+          "reset_count": 8,
+          "measure_count": 3,
+          "ops": {
+            "sx": 108,
+            "rz": 94,
+            "cz": 45,
+            "reset": 8,
+            "x": 4,
+            "measure": 3
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "ae29eb5de5eb4d44a4b298ea8ce4500cf377f1e8eed1f401dbf2f54b7699cf78",
+          "transpiled_fake_fez_qasm3_sha256": "9bd1e7fa5ea40c88fbe20ed9a61cfad85d497969c65b796dcecf4001899c9588"
+        },
+        "circuit_build_s": 0.0002316670143045485,
+        "fake_fez_transpile_s": 0.009023624996189028,
+        "live_ibm_transpile_s": 0.01347954198718071
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.8125,
+          "fidelity_wilson_95_percent_interval": [
+            0.7874420167068871,
+            0.8352221057681019
+          ],
+          "global_target_projection_successes": 832,
+          "mean_correct_edge_policy_fraction": 0.7578125,
+          "all_edge_policies_correct_fraction": 0.7578125,
+          "edge_correct_policy_fractions": [
+            0.7578125
+          ],
+          "abs_error_vs_exact_fidelity": 0.0
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.2204354590503499,
+          "estimated_jit_compile_s": 0.22037187608657405,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 6.358296377584338e-05,
+          "warm_exec_mean_s": 6.654671626165509e-05,
+          "warm_exec_min_s": 6.158300675451756e-05,
+          "warm_exec_max_s": 8.124997839331627e-05,
+          "warm_us_per_shot": 0.06209273806234705,
+          "warm_learners_per_second": 16104942.883915093
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.8154296875,
+          "fidelity_wilson_95_percent_interval": [
+            0.7905045479337584,
+            0.8379970506894338
+          ],
+          "global_target_projection_successes": 835,
+          "mean_correct_edge_policy_fraction": 0.75390625,
+          "all_edge_policies_correct_fraction": 0.75390625,
+          "ideal_fidelity_implied_by_measured_policy": 0.8154296875,
+          "edge_correct_policy_fractions": [
+            0.75390625
+          ],
+          "confidence_state_counts": [
+            [
+              252,
+              772
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0029296875
+        },
+        "timing": {
+          "first_exec_s": 0.0047478750348091125,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.00713116698898375,
+          "warm_exec_mean_s": 0.012514341610949487,
+          "warm_exec_min_s": 0.005739000043831766,
+          "warm_exec_max_s": 0.02207804098725319,
+          "warm_us_per_shot": 6.964030262679444,
+          "warm_learners_per_second": 143595.01068785496
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.751953125,
+          "fidelity_wilson_95_percent_interval": [
+            0.7245920516366188,
+            0.7774308971088412
+          ],
+          "global_target_projection_successes": 770,
+          "mean_correct_edge_policy_fraction": 0.7197265625,
+          "all_edge_policies_correct_fraction": 0.7197265625,
+          "ideal_fidelity_implied_by_measured_policy": 0.789794921875,
+          "edge_correct_policy_fractions": [
+            0.7197265625
+          ],
+          "confidence_state_counts": [
+            [
+              287,
+              737
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.060546875
+        },
+        "timing": {
+          "first_exec_s": 0.881122958031483,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.7120397909893654,
+          "warm_exec_mean_s": 0.7632252636637228,
+          "warm_exec_min_s": 0.7085554999648593,
+          "warm_exec_max_s": 0.8690805000369437,
+          "warm_us_per_shot": 695.3513583880522,
+          "warm_learners_per_second": 1438.1218759939973
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81opvm9nnc73d88qk0",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.671875,
+          "fidelity_wilson_95_percent_interval": [
+            0.6425210169837241,
+            0.69994425037752
+          ],
+          "global_target_projection_successes": 688,
+          "mean_correct_edge_policy_fraction": 0.65234375,
+          "all_edge_policies_correct_fraction": 0.65234375,
+          "ideal_fidelity_implied_by_measured_policy": 0.7392578125,
+          "edge_correct_policy_fractions": [
+            0.65234375
+          ],
+          "confidence_state_counts": [
+            [
+              356,
+              668
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.140625
+        },
+        "timing": {
+          "submit_to_done_wall_s": 7.936202208977193,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7750.19746970429,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.276443392,
+          "circuits_exec_us_per_shot": 269.96425,
+          "circuits_exec_learners_per_second": 3704.1941664498167,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033475
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n2_k2",
+        "label": "N=2, K=2",
+        "system_qubits": 2,
+        "episodes": 2,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "61/64",
+        "global_fidelity": 0.953125,
+        "all_edges_correct_exact": "15/16",
+        "all_edges_correct": 0.9375,
+        "mean_edge_correct": 0.9375,
+        "per_edge_correct": [
+          0.9375
+        ],
+        "good_actions": [
+          1
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 4,
+          "active_qubits": 4,
+          "depth": 26,
+          "size": 46,
+          "cz_count": 0,
+          "reset_count": 14,
+          "measure_count": 3,
+          "ops": {
+            "reset": 14,
+            "x": 10,
+            "h": 6,
+            "cx": 5,
+            "ccx": 3,
+            "mcphase": 3,
+            "measure": 3,
+            "ccx_o0": 2
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 276,
+          "size": 448,
+          "cz_count": 79,
+          "reset_count": 14,
+          "measure_count": 3,
+          "ops": {
+            "sx": 185,
+            "rz": 159,
+            "cz": 79,
+            "reset": 14,
+            "x": 8,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": 38.12399999999988
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 276,
+          "size": 438,
+          "cz_count": 79,
+          "reset_count": 14,
+          "measure_count": 3,
+          "ops": {
+            "sx": 184,
+            "rz": 152,
+            "cz": 79,
+            "reset": 14,
+            "x": 6,
+            "measure": 3
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "d429da6530249be523dea3d5201b3edf42dbcf3f72a6463f22b36d3b0e30b203",
+          "transpiled_fake_fez_qasm3_sha256": "d6fa46495cd43bc7a3992def97a09f1d42956cc93e7eb53b5986cef760bc6378"
+        },
+        "circuit_build_s": 0.0002859999658539891,
+        "fake_fez_transpile_s": 0.009647458035033196,
+        "live_ibm_transpile_s": 0.02564670902211219
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.9560546875,
+          "fidelity_wilson_95_percent_interval": [
+            0.9417039256155445,
+            0.9669965281213927
+          ],
+          "global_target_projection_successes": 979,
+          "mean_correct_edge_policy_fraction": 0.943359375,
+          "all_edge_policies_correct_fraction": 0.943359375,
+          "edge_correct_policy_fractions": [
+            0.943359375
+          ],
+          "abs_error_vs_exact_fidelity": 0.0029296875
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.22723495797254145,
+          "estimated_jit_compile_s": 0.22715233301278204,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 8.26249597594142e-05,
+          "warm_exec_mean_s": 8.123827166855335e-05,
+          "warm_exec_min_s": 7.43329874239862e-05,
+          "warm_exec_max_s": 9.68750100582838e-05,
+          "warm_us_per_shot": 0.08068843726505293,
+          "warm_learners_per_second": 12393349.454954822
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.9638671875,
+          "fidelity_wilson_95_percent_interval": [
+            0.9505936404967826,
+            0.9736734163020292
+          ],
+          "global_target_projection_successes": 987,
+          "mean_correct_edge_policy_fraction": 0.9482421875,
+          "all_edge_policies_correct_fraction": 0.9482421875,
+          "ideal_fidelity_implied_by_measured_policy": 0.961181640625,
+          "edge_correct_policy_fractions": [
+            0.9482421875
+          ],
+          "confidence_state_counts": [
+            [
+              53,
+              971
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0107421875
+        },
+        "timing": {
+          "first_exec_s": 0.008442667021881789,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.009284416970331222,
+          "warm_exec_mean_s": 0.008706199785228819,
+          "warm_exec_min_s": 0.006891041004564613,
+          "warm_exec_max_s": 0.009500082989688963,
+          "warm_us_per_shot": 9.066813447589084,
+          "warm_learners_per_second": 110292.33211651725
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.859375,
+          "fidelity_wilson_95_percent_interval": [
+            0.8367370866634047,
+            0.8793266541828326
+          ],
+          "global_target_projection_successes": 880,
+          "mean_correct_edge_policy_fraction": 0.86328125,
+          "all_edge_policies_correct_fraction": 0.86328125,
+          "ideal_fidelity_implied_by_measured_policy": 0.8974609375,
+          "edge_correct_policy_fractions": [
+            0.86328125
+          ],
+          "confidence_state_counts": [
+            [
+              140,
+              884
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.09375
+        },
+        "timing": {
+          "first_exec_s": 0.714880749990698,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.8960797089966945,
+          "warm_exec_mean_s": 0.8454878336827581,
+          "warm_exec_min_s": 0.7391785000218078,
+          "warm_exec_max_s": 0.901205292029772,
+          "warm_us_per_shot": 875.0778408170845,
+          "warm_learners_per_second": 1142.7554822623233
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81orph8vic73c8dp20",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.70703125,
+          "fidelity_wilson_95_percent_interval": [
+            0.6784230275494244,
+            0.7340919535902558
+          ],
+          "global_target_projection_successes": 724,
+          "mean_correct_edge_policy_fraction": 0.7021484375,
+          "all_edge_policies_correct_fraction": 0.7021484375,
+          "ideal_fidelity_implied_by_measured_policy": 0.776611328125,
+          "edge_correct_policy_fractions": [
+            0.7021484375
+          ],
+          "confidence_state_counts": [
+            [
+              305,
+              719
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.24609375
+        },
+        "timing": {
+          "submit_to_done_wall_s": 7.923040875000879,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7737.344604493046,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.286882048,
+          "circuits_exec_us_per_shot": 280.15825,
+          "circuits_exec_learners_per_second": 3569.4112166962777,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033649
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n2_k4",
+        "label": "N=2, K=4",
+        "system_qubits": 2,
+        "episodes": 4,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "1021/1024",
+        "global_fidelity": 0.9970703125,
+        "all_edges_correct_exact": "255/256",
+        "all_edges_correct": 0.99609375,
+        "mean_edge_correct": 0.99609375,
+        "per_edge_correct": [
+          0.99609375
+        ],
+        "good_actions": [
+          1
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 4,
+          "active_qubits": 4,
+          "depth": 44,
+          "size": 80,
+          "cz_count": 0,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "reset": 26,
+            "x": 18,
+            "h": 10,
+            "cx": 9,
+            "ccx": 5,
+            "mcphase": 5,
+            "ccx_o0": 4,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 490,
+          "size": 812,
+          "cz_count": 147,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "sx": 339,
+            "rz": 283,
+            "cz": 147,
+            "reset": 26,
+            "x": 14,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": 66.68399999999964
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 490,
+          "size": 790,
+          "cz_count": 147,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "sx": 336,
+            "rz": 268,
+            "cz": 147,
+            "reset": 26,
+            "x": 10,
+            "measure": 3
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "e3adefac83e8147f812ac1170653deba64eb42af212d2a5cc40fb45cfe056ae1",
+          "transpiled_fake_fez_qasm3_sha256": "4682a991143e17b3d257a95ac2061165473f8fcbc296b747631434b936b96fab"
+        },
+        "circuit_build_s": 0.0003477080026641488,
+        "fake_fez_transpile_s": 0.010760375007521361,
+        "live_ibm_transpile_s": 0.027492791996337473
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.99609375,
+          "fidelity_wilson_95_percent_interval": [
+            0.9899993755946205,
+            0.9984799188344246
+          ],
+          "global_target_projection_successes": 1020,
+          "mean_correct_edge_policy_fraction": 0.99609375,
+          "all_edge_policies_correct_fraction": 0.99609375,
+          "edge_correct_policy_fractions": [
+            0.99609375
+          ],
+          "abs_error_vs_exact_fidelity": 0.0009765625
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.2265757920104079,
+          "estimated_jit_compile_s": 0.22646933404030278,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 0.0001064579701051116,
+          "warm_exec_mean_s": 0.00010677663376554847,
+          "warm_exec_min_s": 0.00010254100197926164,
+          "warm_exec_max_s": 0.00011462497059255838,
+          "warm_us_per_shot": 0.10396286143077305,
+          "warm_learners_per_second": 9618819.511483738
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.998046875,
+          "fidelity_wilson_95_percent_interval": [
+            0.9929067260218678,
+            0.9994642191726459
+          ],
+          "global_target_projection_successes": 1022,
+          "mean_correct_edge_policy_fraction": 0.998046875,
+          "all_edge_policies_correct_fraction": 0.998046875,
+          "ideal_fidelity_implied_by_measured_policy": 0.99853515625,
+          "edge_correct_policy_fractions": [
+            0.998046875
+          ],
+          "confidence_state_counts": [
+            [
+              2,
+              1022
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0009765625
+        },
+        "timing": {
+          "first_exec_s": 0.0208473329548724,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.015553458943031728,
+          "warm_exec_mean_s": 0.015708616795018317,
+          "warm_exec_min_s": 0.015157625020947307,
+          "warm_exec_max_s": 0.016589874983765185,
+          "warm_us_per_shot": 15.188924749054422,
+          "warm_learners_per_second": 65837.4451464877
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.8955078125,
+          "fidelity_wilson_95_percent_interval": [
+            0.8752704493648329,
+            0.9127888306425751
+          ],
+          "global_target_projection_successes": 917,
+          "mean_correct_edge_policy_fraction": 0.8837890625,
+          "all_edge_policies_correct_fraction": 0.8837890625,
+          "ideal_fidelity_implied_by_measured_policy": 0.912841796875,
+          "edge_correct_policy_fractions": [
+            0.8837890625
+          ],
+          "confidence_state_counts": [
+            [
+              119,
+              905
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.1015625
+        },
+        "timing": {
+          "first_exec_s": 0.7146089590387419,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.8693103339755908,
+          "warm_exec_mean_s": 0.828519208317933,
+          "warm_exec_min_s": 0.7207830409752205,
+          "warm_exec_max_s": 0.8954642500029877,
+          "warm_us_per_shot": 848.9358730230379,
+          "warm_learners_per_second": 1177.945274522358
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81otph8vic73c8dp6g",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.6376953125,
+          "fidelity_wilson_95_percent_interval": [
+            0.6077909860191898,
+            0.6665703929463523
+          ],
+          "global_target_projection_successes": 653,
+          "mean_correct_edge_policy_fraction": 0.6650390625,
+          "all_edge_policies_correct_fraction": 0.6650390625,
+          "ideal_fidelity_implied_by_measured_policy": 0.748779296875,
+          "edge_correct_policy_fractions": [
+            0.6650390625
+          ],
+          "confidence_state_counts": [
+            [
+              343,
+              681
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.359375
+        },
+        "timing": {
+          "submit_to_done_wall_s": 8.05098249996081,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7862.2875976179785,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.30775936000000004,
+          "circuits_exec_us_per_shot": 300.54625000000004,
+          "circuits_exec_learners_per_second": 3327.2749202493787,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033997
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n2_k4_frozen",
+        "label": "N=2, K=4 (frozen control)",
+        "system_qubits": 2,
+        "episodes": 4,
+        "policy_bits": 1,
+        "learning_enabled": false
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "1/4",
+        "global_fidelity": 0.25,
+        "all_edges_correct_exact": "0",
+        "all_edges_correct": 0.0,
+        "mean_edge_correct": 0.0,
+        "per_edge_correct": [
+          0.0
+        ],
+        "good_actions": [
+          1
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 4,
+          "active_qubits": 4,
+          "depth": 44,
+          "size": 68,
+          "cz_count": 0,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "reset": 26,
+            "h": 10,
+            "x": 10,
+            "ccx": 5,
+            "mcphase": 5,
+            "cx": 5,
+            "ccx_o0": 4,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 506,
+          "size": 698,
+          "cz_count": 124,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "sx": 287,
+            "rz": 248,
+            "cz": 124,
+            "reset": 26,
+            "x": 10,
+            "measure": 3
+          },
+          "serial_instruction_duration_sum_us": 63.407999999999745
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 4,
+          "depth": 506,
+          "size": 698,
+          "cz_count": 124,
+          "reset_count": 26,
+          "measure_count": 3,
+          "ops": {
+            "sx": 287,
+            "rz": 248,
+            "cz": 124,
+            "reset": 26,
+            "x": 10,
+            "measure": 3
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "76536ba3449decc7f13905901f626f2de8f056bb5342775bfb58b38b9b8f5909",
+          "transpiled_fake_fez_qasm3_sha256": "4fbd748feecfe91be31e175c401ae0093da838d530715f51bc1c41208c028ca7"
+        },
+        "circuit_build_s": 0.00032704195473343134,
+        "fake_fez_transpile_s": 0.009814458026085049,
+        "live_ibm_transpile_s": 0.025531375024002045
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.25390625,
+          "fidelity_wilson_95_percent_interval": [
+            0.22820173108428668,
+            0.28145027246665966
+          ],
+          "global_target_projection_successes": 260,
+          "mean_correct_edge_policy_fraction": 0.0,
+          "all_edge_policies_correct_fraction": 0.0,
+          "edge_correct_policy_fractions": [
+            0.0
+          ],
+          "abs_error_vs_exact_fidelity": 0.00390625
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.198475832992699,
+          "estimated_jit_compile_s": 0.19842020800570026,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 5.562498699873686e-05,
+          "warm_exec_mean_s": 5.908992607146501e-05,
+          "warm_exec_min_s": 5.3916010074317455e-05,
+          "warm_exec_max_s": 8.287501987069845e-05,
+          "warm_us_per_shot": 0.05432127636595396,
+          "warm_learners_per_second": 18408993.06678945
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.2578125,
+          "fidelity_wilson_95_percent_interval": [
+            0.23196034176206393,
+            0.2854749633198197
+          ],
+          "global_target_projection_successes": 264,
+          "mean_correct_edge_policy_fraction": 0.0,
+          "all_edge_policies_correct_fraction": 0.0,
+          "ideal_fidelity_implied_by_measured_policy": 0.25,
+          "edge_correct_policy_fractions": [
+            0.0
+          ],
+          "confidence_state_counts": [
+            [
+              1024,
+              0
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0078125
+        },
+        "timing": {
+          "first_exec_s": 0.016878082999028265,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.015421707998029888,
+          "warm_exec_mean_s": 0.01873114160262048,
+          "warm_exec_min_s": 0.013626708008814603,
+          "warm_exec_max_s": 0.033483500010333955,
+          "warm_us_per_shot": 15.060261716826062,
+          "warm_learners_per_second": 66399.90850110866
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.2890625,
+          "fidelity_wilson_95_percent_interval": [
+            0.26212581378546146,
+            0.317575903543921
+          ],
+          "global_target_projection_successes": 296,
+          "mean_correct_edge_policy_fraction": 0.06640625,
+          "all_edge_policies_correct_fraction": 0.06640625,
+          "ideal_fidelity_implied_by_measured_policy": 0.2998046875,
+          "edge_correct_policy_fractions": [
+            0.06640625
+          ],
+          "confidence_state_counts": [
+            [
+              956,
+              68
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0390625
+        },
+        "timing": {
+          "first_exec_s": 0.9025844169664197,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.7234537919866852,
+          "warm_exec_mean_s": 0.7748454166770292,
+          "warm_exec_min_s": 0.7143795000156388,
+          "warm_exec_max_s": 0.8867029580287635,
+          "warm_us_per_shot": 706.4978437369973,
+          "warm_learners_per_second": 1415.4324869705654
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81p01h8vic73c8dpbg",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.3408203125,
+          "fidelity_wilson_95_percent_interval": [
+            0.3124323751921768,
+            0.37039808742212577
+          ],
+          "global_target_projection_successes": 349,
+          "mean_correct_edge_policy_fraction": 0.17578125,
+          "all_edge_policies_correct_fraction": 0.17578125,
+          "ideal_fidelity_implied_by_measured_policy": 0.3818359375,
+          "edge_correct_policy_fractions": [
+            0.17578125
+          ],
+          "confidence_state_counts": [
+            [
+              844,
+              180
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0908203125
+        },
+        "timing": {
+          "submit_to_done_wall_s": 8.104498916014563,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7914.549722670472,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.307284736,
+          "circuits_exec_us_per_shot": 300.08275,
+          "circuits_exec_learners_per_second": 3332.414142432379,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033989
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n3_k0",
+        "label": "N=3, K=0 (baseline)",
+        "system_qubits": 3,
+        "episodes": 0,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "1/4",
+        "global_fidelity": 0.25,
+        "all_edges_correct_exact": "0",
+        "all_edges_correct": 0.0,
+        "mean_edge_correct": 0.5,
+        "per_edge_correct": [
+          0.0,
+          1.0
+        ],
+        "good_actions": [
+          1,
+          0
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 6,
+          "active_qubits": 5,
+          "depth": 12,
+          "size": 20,
+          "cz_count": 0,
+          "reset_count": 3,
+          "measure_count": 5,
+          "ops": {
+            "measure": 5,
+            "x": 4,
+            "reset": 3,
+            "h": 2,
+            "ccx": 2,
+            "mcphase": 2,
+            "cx": 2
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 5,
+          "depth": 133,
+          "size": 200,
+          "cz_count": 35,
+          "reset_count": 3,
+          "measure_count": 5,
+          "ops": {
+            "sx": 81,
+            "rz": 74,
+            "cz": 35,
+            "measure": 5,
+            "reset": 3,
+            "x": 2
+          },
+          "serial_instruction_duration_sum_us": 17.48400000000001
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 5,
+          "depth": 133,
+          "size": 201,
+          "cz_count": 35,
+          "reset_count": 3,
+          "measure_count": 5,
+          "ops": {
+            "sx": 81,
+            "rz": 74,
+            "cz": 35,
+            "measure": 5,
+            "x": 3,
+            "reset": 3
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "21de6b8766e546ac478ac80667c467d0e98d39cf4030e634db9d8157d5a84662",
+          "transpiled_fake_fez_qasm3_sha256": "d415d433648693c72f1597e47decb56317721128c685e0b4e09bac0786ed860f"
+        },
+        "circuit_build_s": 0.00017929199384525418,
+        "fake_fez_transpile_s": 0.008578334003686905,
+        "live_ibm_transpile_s": 0.01376699999673292
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.25390625,
+          "fidelity_wilson_95_percent_interval": [
+            0.22820173108428668,
+            0.28145027246665966
+          ],
+          "global_target_projection_successes": 260,
+          "mean_correct_edge_policy_fraction": 0.5,
+          "all_edge_policies_correct_fraction": 0.0,
+          "edge_correct_policy_fractions": [
+            0.0,
+            1.0
+          ],
+          "abs_error_vs_exact_fidelity": 0.00390625
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.19727599999168888,
+          "estimated_jit_compile_s": 0.1972198750008829,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 5.6124990805983543e-05,
+          "warm_exec_mean_s": 5.9048284310847524e-05,
+          "warm_exec_min_s": 5.4500007536262274e-05,
+          "warm_exec_max_s": 8.112500654533505e-05,
+          "warm_us_per_shot": 0.054809561333968304,
+          "warm_learners_per_second": 18244991.852913234
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.24609375,
+          "fidelity_wilson_95_percent_interval": [
+            0.22069299211438048,
+            0.27339240837469103
+          ],
+          "global_target_projection_successes": 252,
+          "mean_correct_edge_policy_fraction": 0.5,
+          "all_edge_policies_correct_fraction": 0.0,
+          "ideal_fidelity_implied_by_measured_policy": 0.25,
+          "edge_correct_policy_fractions": [
+            0.0,
+            1.0
+          ],
+          "confidence_state_counts": [
+            [
+              1024,
+              0
+            ],
+            [
+              1024,
+              0
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.00390625
+        },
+        "timing": {
+          "first_exec_s": 0.0030681249918416142,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.0035087080323137343,
+          "warm_exec_mean_s": 0.004154583218041808,
+          "warm_exec_min_s": 0.003012708039022982,
+          "warm_exec_max_s": 0.006036999984644353,
+          "warm_us_per_shot": 3.426472687806381,
+          "warm_learners_per_second": 291845.31473391
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.2421875,
+          "fidelity_wilson_95_percent_interval": [
+            0.2169429526856894,
+            0.2693591462724448
+          ],
+          "global_target_projection_successes": 248,
+          "mean_correct_edge_policy_fraction": 0.5,
+          "all_edge_policies_correct_fraction": 0.021484375,
+          "ideal_fidelity_implied_by_measured_policy": 0.26611328125,
+          "edge_correct_policy_fractions": [
+            0.021484375,
+            0.978515625
+          ],
+          "confidence_state_counts": [
+            [
+              1002,
+              22
+            ],
+            [
+              1002,
+              22
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0078125
+        },
+        "timing": {
+          "first_exec_s": 0.8860267909476534,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.7129077920108102,
+          "warm_exec_mean_s": 0.7159129030187614,
+          "warm_exec_min_s": 0.7127894170116633,
+          "warm_exec_max_s": 0.7220415000338107,
+          "warm_us_per_shot": 696.1990156355569,
+          "warm_learners_per_second": 1436.3708904229125
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81p27m9nnc73d88r7g",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.21875,
+          "fidelity_wilson_95_percent_interval": [
+            0.19450645342110545,
+            0.24509583635140453
+          ],
+          "global_target_projection_successes": 224,
+          "mean_correct_edge_policy_fraction": 0.4912109375,
+          "all_edge_policies_correct_fraction": 0.056640625,
+          "ideal_fidelity_implied_by_measured_policy": 0.29248046875,
+          "edge_correct_policy_fractions": [
+            0.06640625,
+            0.916015625
+          ],
+          "confidence_state_counts": [
+            [
+              956,
+              68
+            ],
+            [
+              938,
+              86
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.03125
+        },
+        "timing": {
+          "submit_to_done_wall_s": 7.953916499973275,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 7767.496582005151,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.27016627200000004,
+          "circuits_exec_us_per_shot": 263.83425000000005,
+          "circuits_exec_learners_per_second": 3790.258467200524,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.033371
+        }
+      }
+    },
+    {
+      "condition": {
+        "condition_id": "n3_k2",
+        "label": "N=3, K=2",
+        "system_qubits": 3,
+        "episodes": 2,
+        "policy_bits": 1,
+        "learning_enabled": true
+      },
+      "exact_reference": {
+        "global_fidelity_exact": "61/64",
+        "global_fidelity": 0.953125,
+        "all_edges_correct_exact": "15/16",
+        "all_edges_correct": 0.9375,
+        "mean_edge_correct": 0.96875,
+        "per_edge_correct": [
+          0.9375,
+          1.0
+        ],
+        "good_actions": [
+          1,
+          0
+        ]
+      },
+      "circuit_resources": {
+        "logical": {
+          "num_qubits": 6,
+          "active_qubits": 6,
+          "depth": 46,
+          "size": 88,
+          "cz_count": 0,
+          "reset_count": 27,
+          "measure_count": 5,
+          "ops": {
+            "reset": 27,
+            "x": 20,
+            "h": 10,
+            "cx": 10,
+            "ccx": 6,
+            "mcphase": 6,
+            "measure": 5,
+            "ccx_o0": 4
+          },
+          "serial_instruction_duration_sum_us": null
+        },
+        "fake_fez_transpiled": {
+          "num_qubits": 156,
+          "active_qubits": 6,
+          "depth": 583,
+          "size": 870,
+          "cz_count": 163,
+          "reset_count": 27,
+          "measure_count": 5,
+          "ops": {
+            "sx": 366,
+            "rz": 297,
+            "cz": 163,
+            "reset": 27,
+            "x": 12,
+            "measure": 5
+          },
+          "serial_instruction_duration_sum_us": 73.33199999999952
+        },
+        "live_ibm_isa": {
+          "num_qubits": 156,
+          "active_qubits": 6,
+          "depth": 579,
+          "size": 863,
+          "cz_count": 163,
+          "reset_count": 27,
+          "measure_count": 5,
+          "ops": {
+            "sx": 365,
+            "rz": 292,
+            "cz": 163,
+            "reset": 27,
+            "x": 11,
+            "measure": 5
+          }
+        },
+        "hashes": {
+          "logical_qasm3_sha256": "60d4cd16af6b685a18a0792b15ea0d384c381b4a608a4ea5f7b7030c710c810d",
+          "transpiled_fake_fez_qasm3_sha256": "a64d77dcd12427090accae4f58cec2cb1e8c3c59b289ed4eb1ab99509b91a05c"
+        },
+        "circuit_build_s": 0.0003584579681046307,
+        "fake_fez_transpile_s": 0.1789310000021942,
+        "live_ibm_transpile_s": 0.02068345801671967
+      },
+      "jax_cpu": {
+        "metrics": {
+          "observed_ghz_fidelity": 0.9443359375,
+          "fidelity_wilson_95_percent_interval": [
+            0.928560863765797,
+            0.9567896853783279
+          ],
+          "global_target_projection_successes": 967,
+          "mean_correct_edge_policy_fraction": 0.96630859375,
+          "all_edge_policies_correct_fraction": 0.9326171875,
+          "edge_correct_policy_fractions": [
+            0.9326171875,
+            1.0
+          ],
+          "abs_error_vs_exact_fidelity": 0.0087890625
+        },
+        "timing": {
+          "cold_compile_and_first_run_s": 0.2743509589927271,
+          "estimated_jit_compile_s": 0.27423412597272545,
+          "warm_repeats": 25,
+          "warm_exec_median_s": 0.00011683302000164986,
+          "warm_exec_mean_s": 0.00012051488040015101,
+          "warm_exec_min_s": 0.00011125003220513463,
+          "warm_exec_max_s": 0.00014354102313518524,
+          "warm_us_per_shot": 0.11409474609536119,
+          "warm_learners_per_second": 8764645.474246403
+        }
+      },
+      "aer_ideal": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.9580078125,
+          "fidelity_wilson_95_percent_interval": [
+            0.9439153589718369,
+            0.9686767455305688
+          ],
+          "global_target_projection_successes": 981,
+          "mean_correct_edge_policy_fraction": 0.97021484375,
+          "all_edge_policies_correct_fraction": 0.9404296875,
+          "ideal_fidelity_implied_by_measured_policy": 0.955322265625,
+          "edge_correct_policy_fractions": [
+            0.9404296875,
+            1.0
+          ],
+          "confidence_state_counts": [
+            [
+              61,
+              963
+            ],
+            [
+              1024,
+              0
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.0048828125
+        },
+        "timing": {
+          "first_exec_s": 0.009644458012189716,
+          "warm_repeats": 5,
+          "warm_exec_median_s": 0.010352207988034934,
+          "warm_exec_mean_s": 0.010470599809195846,
+          "warm_exec_min_s": 0.00947945803636685,
+          "warm_exec_max_s": 0.011697875044774264,
+          "warm_us_per_shot": 10.109578113315365,
+          "warm_learners_per_second": 98916.09608148693
+        }
+      },
+      "aer_noisy_fake_fez": {
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.720703125,
+          "fidelity_wilson_95_percent_interval": [
+            0.6924377337054122,
+            0.7473188027925488
+          ],
+          "global_target_projection_successes": 738,
+          "mean_correct_edge_policy_fraction": 0.86572265625,
+          "all_edge_policies_correct_fraction": 0.75390625,
+          "ideal_fidelity_implied_by_measured_policy": 0.8154296875,
+          "edge_correct_policy_fractions": [
+            0.833984375,
+            0.8974609375
+          ],
+          "confidence_state_counts": [
+            [
+              170,
+              854
+            ],
+            [
+              919,
+              105
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.232421875
+        },
+        "timing": {
+          "first_exec_s": 0.7505348750273697,
+          "warm_repeats": 3,
+          "warm_exec_median_s": 0.9045652500353754,
+          "warm_exec_mean_s": 0.8579648470234437,
+          "warm_exec_min_s": 0.7451869160286151,
+          "warm_exec_max_s": 0.9241423750063404,
+          "warm_us_per_shot": 883.3645019876712,
+          "warm_learners_per_second": 1132.0355275199372
+        }
+      },
+      "ibm_qpu": {
+        "job_id": "dc81p4fm9nnc73d88rd0",
+        "backend_name": "ibm_fez",
+        "shots": 1024,
+        "error_mitigation": {
+          "dynamical_decoupling": true,
+          "dd_sequence": "XY4",
+          "dd_skip_reset_qubits": true,
+          "twirling_gates": true,
+          "twirling_measure": true
+        },
+        "metrics": {
+          "shots": 1024,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.3544921875,
+          "fidelity_wilson_95_percent_interval": [
+            0.3257867957156313,
+            0.38428522225695205
+          ],
+          "global_target_projection_successes": 363,
+          "mean_correct_edge_policy_fraction": 0.57470703125,
+          "all_edge_policies_correct_fraction": 0.3271484375,
+          "ideal_fidelity_implied_by_measured_policy": 0.495361328125,
+          "edge_correct_policy_fractions": [
+            0.5400390625,
+            0.609375
+          ],
+          "confidence_state_counts": [
+            [
+              471,
+              553
+            ],
+            [
+              624,
+              400
+            ]
+          ],
+          "abs_error_vs_exact_fidelity": 0.5986328125
+        },
+        "timing": {
+          "submit_to_done_wall_s": 8.663036791025661,
+          "qpu_usage_delta_s": 3.0,
+          "wall_us_per_shot": 8459.996866235997,
+          "qpu_us_per_shot": null,
+          "qpu_learners_per_second": null,
+          "circuits_exec_s": 0.31025152,
+          "circuits_exec_us_per_shot": 302.98,
+          "circuits_exec_learners_per_second": 3300.5478909498975,
+          "qpu_charge_s": 3.0,
+          "qpu_resource_units": 0.034039
+        }
+      }
+    }
+  ]
+}

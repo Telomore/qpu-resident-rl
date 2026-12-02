@@ -1,0 +1,31 @@
+flowchart TD
+    HOST["Python host: choose target and fit qubit budget"]
+    BUILD["Build full circuit, compile, and submit once"]
+    HOST --> BUILD
+
+    subgraph CIRCUIT["One circuit execution: one independent training shot"]
+        direction TB
+        INIT["Initialize system, policy memory, and work qubits"]
+        subgraph TRAIN["Training: fixed rounds over every neighboring pair"]
+            direction LR
+            ACTION["Policy selects gate action"]
+            PROBE["Environment: Bell probe on a pair"]
+            REWARD["Compute quantum reward flag"]
+            UPDATE["Update edge policy; reset probe and work"]
+            ACTION --> PROBE --> REWARD --> UPDATE
+            UPDATE -->|"Next scheduled probe; keep memory"| ACTION
+        end
+        subgraph EVALUATE["Evaluation: learning disabled"]
+            direction LR
+            RESET["Reset system; keep learned policy"]
+            GHZ["Assemble GHZ with learned actions"]
+            VERIFY["Inverse GHZ preparation"]
+            MEASURE["Measure system and policy at the end"]
+            RESET --> GHZ --> VERIFY --> MEASURE
+        end
+        INIT --> TRAIN
+        TRAIN -->|"All fixed training rounds complete"| EVALUATE
+    end
+
+    BUILD --> CIRCUIT
+    CIRCUIT --> RESULTS["Python host: analyze final counts and compare exact reference"]

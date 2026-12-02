@@ -1,0 +1,39 @@
+flowchart TD
+    HOST["Python host before execution<br/>Declare finite model and fixed schedule"]
+    BUILD["Compile the finite map and unroll<br/>all training and evaluation gates"]
+    SUBMIT["Compile and submit one circuit batch"]
+    HOST --> BUILD --> SUBMIT
+
+    subgraph CIRCUIT["Inside one 156-qubit circuit: one shot is one independent learner"]
+        direction TB
+        INIT["Initialize 8-bit environment state<br/>and 96-bit Q table"]
+        subgraph TRAIN["Fixed training schedule; all values are computational-basis data"]
+            direction LR
+            OBS["Read four coordinate MSBs<br/>to form one of 16 observations"]
+            POLICY["Read both Q values<br/>and select left/right action"]
+            PHYSICS["Apply action through finite<br/>five-substep physics gates"]
+            REWARD["Physics gates set done and<br/>one-bit survival reward"]
+            UPDATE["Update selected Q entry:<br/>terminal r; else min(7, r + max Q′)"]
+            OBS --> POLICY --> PHYSICS --> REWARD --> UPDATE
+            UPDATE -->|"Next predetermined step; keep Q memory"| OBS
+        end
+        subgraph EVALUATE["Held-out evaluation: learning disabled"]
+            direction LR
+            RESET["Reset environment only;<br/>keep learned Q table"]
+            GREEDY["Choose greedy action;<br/>uniform ties"]
+            EVALPHYSICS["Advance finite physics;<br/>compute reward and done"]
+            LOG["Passively measure state, action,<br/>reward, and physical done"]
+            QOUT["Measure learned Q table<br/>at the end"]
+            RESET --> GREEDY --> EVALPHYSICS --> LOG
+            LOG -->|"Next scheduled evaluation step"| GREEDY
+            LOG -->|"Evaluation complete"| QOUT
+        end
+        INIT --> TRAIN
+        TRAIN -->|"All scheduled episodes complete"| EVALUATE
+    end
+
+    SUBMIT --> CIRCUIT
+    CIRCUIT --> POST["Python host after execution:<br/>analyze final counts and compare the independent reference"]
+
+    %% Allocation: Q memory96 + environment16 + flags4 + workspace40 =156.
+    %% Scope: coarse finite-grid CartPole-like task; no real QPU run.

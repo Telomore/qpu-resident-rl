@@ -1,0 +1,11 @@
+{
+  "episodes": [0, 1, 2, 4, 8, 16],
+  "learning_curve_task": [0, 1],
+  "permutation_tasks_at_four_episodes": [[0, 0], [1, 0], [1, 1]],
+  "shots_per_ideal_condition": 512,
+  "noise_sensitivity_shots": 64,
+  "noise_condition_timeout_seconds": 150,
+  "seed": 1729,
+  "target": "FakeTorino",
+  "notes": "Executed protocol record. CLI arguments select settings. Outputs are simulations or bundled snapshot estimates."
+}

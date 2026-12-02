@@ -1,0 +1,38 @@
+{
+  "experiment": "resident finite-precision CartPole",
+  "project_version": "0.5.0",
+  "primary": {
+    "horizon": 6,
+    "training_episodes": [0, 4, 8, 16, 32],
+    "frozen_control_episodes": 32,
+    "shots": 4096,
+    "seed": 1729,
+    "simulator": "basis",
+    "timeout_seconds": 180
+  },
+  "reference": {
+    "shots": 20000,
+    "seed": 2718,
+    "purpose": "Independent classical validation only; never feeds circuit training."
+  },
+  "aer_cross_check": {
+    "episodes": 4,
+    "horizon": 6,
+    "shots": 8,
+    "timeout_seconds": 180
+  },
+  "target_pilots": [
+    {"episodes": 0, "horizon": 1, "shots": 4, "noise": false},
+    {"episodes": 1, "horizon": 1, "shots": 4, "noise": false},
+    {"episodes": 1, "horizon": 1, "shots": 4, "noise": true}
+  ],
+  "target_name": "largest",
+  "target_timeout_seconds": 180,
+  "pairing": {
+    "conditions": "learned E32 and frozen E32",
+    "method": "Common random numbers in ideal basis simulation, paired by shot index.",
+    "interval": "Normal approximation for independent paired return differences.",
+    "limitation": "A variance-reduction comparison for this ideal model, not a hardware noise experiment."
+  },
+  "scope": "All runtime environment and learner operations are circuit gates. No hybrid optimizer or online host environment. Coarse grid and six-step task differ from standard CartPole-v1."
+}

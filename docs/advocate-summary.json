@@ -1,0 +1,6449 @@
+{
+  "date": "2026-11-05",
+  "target": {
+    "name": "fake_kingston",
+    "fake_class": "FakeKingston",
+    "programming_capacity": 156,
+    "snapshot_date": "2026-04-15T09:15:15+02:00",
+    "offline": true,
+    "access_unverified": true
+  },
+  "versions": {
+    "python": "3.12.11",
+    "qiskit": "2.6.1",
+    "qiskit-aer": "0.18.2",
+    "qiskit-ibm-runtime": "0.51.0",
+    "numpy": "2.5.4"
+  },
+  "seed": 1729,
+  "access": {
+    "advocate_entitlement_verified": false,
+    "reason": "Public fleet capacity verified; personal tier/account not queried.",
+    "hardware_jobs_submitted": 0
+  },
+  "sources": [
+    "https://quantum.cloud.ibm.com/computers?system=&type=Heron",
+    "https://www.ibm.com/downloads/documents/us-en/12f5a71116cdc15e"
+  ],
+  "conditions": [
+    {
+      "case": {
+        "policy_bits": 1,
+        "system_qubits": 78,
+        "episodes": 0,
+        "learning_enabled": false
+      },
+      "shots": 64,
+      "exact": {
+        "system_qubits": 78,
+        "episodes": 0,
+        "policy_bits": 1,
+        "good_actions": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "learning_enabled": false,
+        "invert_reward": false,
+        "global_fidelity": "1/4",
+        "per_edge_correct_probability": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "all_edges_correct_probability": "0",
+        "confidence_probabilities": [
+          {
+            "edge": 0,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 1,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 2,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 3,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 4,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 5,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 6,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 7,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 8,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 9,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 10,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 11,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 12,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 13,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 14,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 15,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 16,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 17,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 18,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 19,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 20,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 21,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 22,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 23,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 24,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 25,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 26,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 27,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 28,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 29,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 30,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 31,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 32,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 33,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 34,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 35,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 36,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 37,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 38,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 39,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 40,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 41,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 42,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 43,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 44,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 45,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 46,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 47,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 48,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 49,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 50,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 51,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 52,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 53,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 54,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 55,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 56,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 57,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 58,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 59,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 60,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 61,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 62,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 63,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 64,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 65,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 66,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 67,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 68,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 69,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 70,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 71,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 72,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 73,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 74,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 75,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 76,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          }
+        ]
+      },
+      "expected_fidelity": 0.25,
+      "timeout_seconds": 180,
+      "status": "completed",
+      "result": {
+        "counts": {
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011": 13,
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000": 21,
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010": 18,
+          "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001": 12
+        },
+        "shots": 64,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 3.522207707996131,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "7444ca557958be8c70a363b3bdca0d18fbc8354f62a4dfdf7577b2da9d918688",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_kingston",
+          "source": "bundled FakeKingston snapshot; no live hardware queried",
+          "target_selection": {
+            "name": "fake_kingston",
+            "fake_class": "FakeKingston",
+            "programming_capacity": 156,
+            "snapshot_date": "2026-04-15T09:15:15+02:00",
+            "offline": true,
+            "access_unverified": true
+          },
+          "snapshot_last_update": "2026-04-15 09:15:15+02:00",
+          "snapshot_properties_sha256": "aa1b59f2a2a3f077ed0a643cfb404b31038dcfdff984714f1fb5b7b594cba633",
+          "compile_seconds": 0.15655333299946506,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.0002515879999999729,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 156,
+            "active_qubits": 155,
+            "active_qubit_indices": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155
+            ],
+            "depth": 7397,
+            "two_qubit_gates": 2819,
+            "operations": {
+              "sx": 5467,
+              "rz": 3613,
+              "cz": 2819,
+              "measure": 155,
+              "x": 108,
+              "reset": 78
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 156,
+          "active_qubits": 155,
+          "active_qubit_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ],
+          "depth": 7397,
+          "two_qubit_gates": 2819,
+          "operations": {
+            "sx": 5467,
+            "rz": 3613,
+            "cz": 2819,
+            "measure": 155,
+            "x": 108,
+            "reset": 78
+          }
+        },
+        "config": {
+          "system_qubits": 78,
+          "episodes": 0,
+          "good_actions": null,
+          "learning_enabled": false,
+          "invert_reward": false,
+          "phase_flip": false,
+          "policy_bits": 1
+        },
+        "host_training_feedback_calls": 0,
+        "versions": {
+          "python": "3.12.11",
+          "qiskit": "2.6.1",
+          "qiskit-aer": "0.18.2",
+          "qiskit-ibm-runtime": "0.51.0",
+          "numpy": "2.5.4"
+        },
+        "summary": {
+          "shots": 64,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 0.328125,
+          "fidelity_wilson_95_percent_interval": [
+            0.22570557904469185,
+            0.45000894150908494
+          ],
+          "global_target_projection_successes": 21,
+          "mean_correct_edge_policy_fraction": 0.4935064935064935,
+          "all_edge_policies_correct_fraction": 0.0,
+          "ideal_fidelity_implied_by_measured_policy": 0.25,
+          "edge_correct_policy_fractions": [
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "confidence_state_counts": [
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              64,
+              0
+            ]
+          ]
+        },
+        "boundary": {
+          "experiment": {
+            "system_qubits": 78,
+            "episodes": 0,
+            "good_actions": null,
+            "learning_enabled": false,
+            "invert_reward": false,
+            "phase_flip": false,
+            "policy_bits": 1
+          },
+          "system_qubits": 78,
+          "learned_memory_qubits": 77,
+          "shared_workspace_qubits": 1,
+          "policy_bits_per_edge": 1,
+          "host_training_feedback_calls": 0,
+          "training_task": "local Bell-probe entangler calibration",
+          "evaluation_task": "global GHZ fidelity via inverse target preparation",
+          "interpretation": "Each shot is an independent complete learning run."
+        },
+        "target_assumption": {
+          "name": "fake_kingston",
+          "fake_class": "FakeKingston",
+          "programming_capacity": 156,
+          "snapshot_date": "2026-04-15T09:15:15+02:00",
+          "offline": true,
+          "access_unverified": true
+        },
+        "target_fitted": true
+      }
+    },
+    {
+      "case": {
+        "policy_bits": 1,
+        "system_qubits": 78,
+        "episodes": 8,
+        "learning_enabled": true
+      },
+      "shots": 64,
+      "exact": {
+        "system_qubits": 78,
+        "episodes": 8,
+        "policy_bits": 1,
+        "good_actions": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "learning_enabled": true,
+        "invert_reward": false,
+        "global_fidelity": "278345025713525398119262316623744061620042313010211728113698110303116067045416417423700265793480415517016006354658536782355761526725796467171207329237383969260942082730791141225172030521341/278469275977917188637766821636980671685377716506870112950390168328813181592326500641230029987632531724770648777685205524334027387779262573135538410627576549575927409323746640019706676772864",
+        "per_edge_correct_probability": [
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536",
+          "1",
+          "65535/65536"
+        ],
+        "all_edges_correct_probability": "69575902239682033653273537071499631232899294627831399958700189406970923882444930754464252765524094195274448053412411800424084893260326941295774242193496610622320076799951493740081787109375/69617318994479297159441705409245167921344429126717528237597542082203295398081625160307507496908132931192662194421301381083506846944815643283884602656894137393981852330936660004926669193216",
+        "confidence_probabilities": [
+          {
+            "edge": 0,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 1,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 2,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 3,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 4,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 5,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 6,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 7,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 8,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 9,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 10,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 11,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 12,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 13,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 14,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 15,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 16,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 17,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 18,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 19,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 20,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 21,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 22,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 23,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 24,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 25,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 26,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 27,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 28,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 29,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 30,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 31,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 32,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 33,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 34,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 35,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 36,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 37,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 38,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 39,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 40,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 41,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 42,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 43,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 44,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 45,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 46,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 47,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 48,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 49,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 50,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 51,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 52,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 53,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 54,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 55,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 56,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 57,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 58,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 59,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 60,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 61,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 62,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 63,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 64,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 65,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 66,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 67,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 68,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 69,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 70,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 71,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 72,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 73,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 74,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          },
+          {
+            "edge": 75,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0"
+            }
+          },
+          {
+            "edge": 76,
+            "good_action": 1,
+            "correct_action_probability": "65535/65536",
+            "confidence_probabilities": {
+              "0": "1/65536",
+              "1": "65535/65536"
+            }
+          }
+        ]
+      },
+      "expected_fidelity": 0.9995538097912042,
+      "timeout_seconds": 180,
+      "status": "completed",
+      "result": {
+        "counts": {
+          "10101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000": 64
+        },
+        "shots": 64,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 35.221761665990925,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "2c7d66be3bf338c928247286515794542077f81614aafbf4523fec41050020d9",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_kingston",
+          "source": "bundled FakeKingston snapshot; no live hardware queried",
+          "target_selection": {
+            "name": "fake_kingston",
+            "fake_class": "FakeKingston",
+            "programming_capacity": 156,
+            "snapshot_date": "2026-04-15T09:15:15+02:00",
+            "offline": true,
+            "access_unverified": true
+          },
+          "snapshot_last_update": "2026-04-15 09:15:15+02:00",
+          "snapshot_properties_sha256": "aa1b59f2a2a3f077ed0a643cfb404b31038dcfdff984714f1fb5b7b594cba633",
+          "compile_seconds": 1.0125805419957032,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.00594859999999624,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 156,
+            "active_qubits": 156,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155
+            ],
+            "depth": 95456,
+            "two_qubit_gates": 36952,
+            "operations": {
+              "sx": 71880,
+              "rz": 48296,
+              "cz": 36952,
+              "reset": 3774,
+              "x": 1942,
+              "measure": 155
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 156,
+          "active_qubits": 156,
+          "active_qubit_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ],
+          "depth": 95456,
+          "two_qubit_gates": 36952,
+          "operations": {
+            "sx": 71880,
+            "rz": 48296,
+            "cz": 36952,
+            "reset": 3774,
+            "x": 1942,
+            "measure": 155
+          }
+        },
+        "config": {
+          "system_qubits": 78,
+          "episodes": 8,
+          "good_actions": null,
+          "learning_enabled": true,
+          "invert_reward": false,
+          "phase_flip": false,
+          "policy_bits": 1
+        },
+        "host_training_feedback_calls": 0,
+        "versions": {
+          "python": "3.12.11",
+          "qiskit": "2.6.1",
+          "qiskit-aer": "0.18.2",
+          "qiskit-ibm-runtime": "0.51.0",
+          "numpy": "2.5.4"
+        },
+        "summary": {
+          "shots": 64,
+          "policy_bits_per_edge": 1,
+          "observed_ghz_fidelity": 1.0,
+          "fidelity_wilson_95_percent_interval": [
+            0.9433759402071946,
+            1.0
+          ],
+          "global_target_projection_successes": 64,
+          "mean_correct_edge_policy_fraction": 1.0,
+          "all_edge_policies_correct_fraction": 1.0,
+          "ideal_fidelity_implied_by_measured_policy": 1.0,
+          "edge_correct_policy_fractions": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "confidence_state_counts": [
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ],
+            [
+              64,
+              0
+            ],
+            [
+              0,
+              64
+            ]
+          ]
+        },
+        "boundary": {
+          "experiment": {
+            "system_qubits": 78,
+            "episodes": 8,
+            "good_actions": null,
+            "learning_enabled": true,
+            "invert_reward": false,
+            "phase_flip": false,
+            "policy_bits": 1
+          },
+          "system_qubits": 78,
+          "learned_memory_qubits": 77,
+          "shared_workspace_qubits": 1,
+          "policy_bits_per_edge": 1,
+          "host_training_feedback_calls": 0,
+          "training_task": "local Bell-probe entangler calibration",
+          "evaluation_task": "global GHZ fidelity via inverse target preparation",
+          "interpretation": "Each shot is an independent complete learning run."
+        },
+        "target_assumption": {
+          "name": "fake_kingston",
+          "fake_class": "FakeKingston",
+          "programming_capacity": 156,
+          "snapshot_date": "2026-04-15T09:15:15+02:00",
+          "offline": true,
+          "access_unverified": true
+        },
+        "target_fitted": true
+      }
+    },
+    {
+      "case": {
+        "policy_bits": 2,
+        "system_qubits": 51,
+        "episodes": 0,
+        "learning_enabled": false
+      },
+      "shots": 64,
+      "exact": {
+        "system_qubits": 51,
+        "episodes": 0,
+        "policy_bits": 2,
+        "good_actions": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "learning_enabled": false,
+        "invert_reward": false,
+        "global_fidelity": "1/4",
+        "per_edge_correct_probability": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "all_edges_correct_probability": "0",
+        "confidence_probabilities": [
+          {
+            "edge": 0,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 1,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 2,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 3,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 4,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 5,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 6,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 7,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 8,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 9,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 10,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 11,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 12,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 13,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 14,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 15,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 16,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 17,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 18,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 19,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 20,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 21,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 22,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 23,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 24,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 25,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 26,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 27,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 28,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 29,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 30,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 31,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 32,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 33,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 34,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 35,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 36,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 37,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 38,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 39,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 40,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 41,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 42,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 43,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 44,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 45,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 46,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 47,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 48,
+            "good_action": 1,
+            "correct_action_probability": "0",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 49,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "0",
+              "1": "1",
+              "2": "0",
+              "3": "0"
+            }
+          }
+        ]
+      },
+      "expected_fidelity": 0.25,
+      "timeout_seconds": 180,
+      "status": "completed",
+      "result": {
+        "counts": {
+          "0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000010": 19,
+          "0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000": 14,
+          "0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000001": 13,
+          "0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000011": 18
+        },
+        "shots": 64,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 1.5468908750044648,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "16292925f7344475a825a56938fa9f3eb90641a156000e5d008be9fef744b9ed",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_kingston",
+          "source": "bundled FakeKingston snapshot; no live hardware queried",
+          "target_selection": {
+            "name": "fake_kingston",
+            "fake_class": "FakeKingston",
+            "programming_capacity": 156,
+            "snapshot_date": "2026-04-15T09:15:15+02:00",
+            "offline": true,
+            "access_unverified": true
+          },
+          "snapshot_last_update": "2026-04-15 09:15:15+02:00",
+          "snapshot_properties_sha256": "aa1b59f2a2a3f077ed0a643cfb404b31038dcfdff984714f1fb5b7b594cba633",
+          "compile_seconds": 0.13310758299485315,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.00016393599999999276,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 156,
+            "active_qubits": 151,
+            "active_qubit_indices": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155
+            ],
+            "depth": 4783,
+            "two_qubit_gates": 1784,
+            "operations": {
+              "sx": 3460,
+              "rz": 2352,
+              "cz": 1784,
+              "measure": 151,
+              "x": 117,
+              "reset": 51
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 156,
+          "active_qubits": 151,
+          "active_qubit_indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ],
+          "depth": 4783,
+          "two_qubit_gates": 1784,
+          "operations": {
+            "sx": 3460,
+            "rz": 2352,
+            "cz": 1784,
+            "measure": 151,
+            "x": 117,
+            "reset": 51
+          }
+        },
+        "config": {
+          "system_qubits": 51,
+          "episodes": 0,
+          "good_actions": null,
+          "learning_enabled": false,
+          "invert_reward": false,
+          "phase_flip": false,
+          "policy_bits": 2
+        },
+        "host_training_feedback_calls": 0,
+        "versions": {
+          "python": "3.12.11",
+          "qiskit": "2.6.1",
+          "qiskit-aer": "0.18.2",
+          "qiskit-ibm-runtime": "0.51.0",
+          "numpy": "2.5.4"
+        },
+        "summary": {
+          "shots": 64,
+          "policy_bits_per_edge": 2,
+          "observed_ghz_fidelity": 0.21875,
+          "fidelity_wilson_95_percent_interval": [
+            0.13502319406719476,
+            0.33432783956625817
+          ],
+          "global_target_projection_successes": 14,
+          "mean_correct_edge_policy_fraction": 0.5,
+          "all_edge_policies_correct_fraction": 0.0,
+          "ideal_fidelity_implied_by_measured_policy": 0.25,
+          "edge_correct_policy_fractions": [
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          "confidence_state_counts": [
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ]
+          ]
+        },
+        "boundary": {
+          "experiment": {
+            "system_qubits": 51,
+            "episodes": 0,
+            "good_actions": null,
+            "learning_enabled": false,
+            "invert_reward": false,
+            "phase_flip": false,
+            "policy_bits": 2
+          },
+          "system_qubits": 51,
+          "learned_memory_qubits": 100,
+          "shared_workspace_qubits": 3,
+          "policy_bits_per_edge": 2,
+          "host_training_feedback_calls": 0,
+          "training_task": "local Bell-probe entangler calibration",
+          "evaluation_task": "global GHZ fidelity via inverse target preparation",
+          "interpretation": "Each shot is an independent complete learning run."
+        },
+        "target_assumption": {
+          "name": "fake_kingston",
+          "fake_class": "FakeKingston",
+          "programming_capacity": 156,
+          "snapshot_date": "2026-04-15T09:15:15+02:00",
+          "offline": true,
+          "access_unverified": true
+        },
+        "target_fitted": true
+      }
+    },
+    {
+      "case": {
+        "policy_bits": 2,
+        "system_qubits": 51,
+        "episodes": 8,
+        "learning_enabled": true
+      },
+      "shots": 64,
+      "exact": {
+        "system_qubits": 51,
+        "episodes": 8,
+        "policy_bits": 2,
+        "good_actions": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "learning_enabled": true,
+        "invert_reward": false,
+        "global_fidelity": "7957604951550660463857549561935393269732391229257816202425824009355425607268493580737874141815326226225795/9173994463960286046443283581208347763186259956673124494950355357547691504353939232280074212440502746218496",
+        "per_edge_correct_probability": [
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1",
+          "16257/16384",
+          "1"
+        ],
+        "all_edges_correct_probability": "1888035445186862984082242888877768776311942080029845026229411723322834243726669590889285196235066846557057/2293498615990071511610820895302086940796564989168281123737588839386922876088484808070018553110125686554624",
+        "confidence_probabilities": [
+          {
+            "edge": 0,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 1,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 2,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 3,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 4,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 5,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 6,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 7,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 8,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 9,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 10,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 11,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 12,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 13,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 14,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 15,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 16,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 17,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 18,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 19,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 20,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 21,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 22,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 23,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 24,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 25,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 26,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 27,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 28,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 29,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 30,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 31,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 32,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 33,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 34,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 35,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 36,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 37,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 38,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 39,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 40,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 41,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 42,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 43,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 44,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 45,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 46,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 47,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          },
+          {
+            "edge": 48,
+            "good_action": 1,
+            "correct_action_probability": "16257/16384",
+            "confidence_probabilities": {
+              "0": "217/65536",
+              "1": "291/65536",
+              "2": "45/8192",
+              "3": "16167/16384"
+            }
+          },
+          {
+            "edge": 49,
+            "good_action": 0,
+            "correct_action_probability": "1",
+            "confidence_probabilities": {
+              "0": "1",
+              "1": "0",
+              "2": "0",
+              "3": "0"
+            }
+          }
+        ]
+      },
+      "expected_fidelity": 0.8674089550426296,
+      "timeout_seconds": 180,
+      "status": "completed",
+      "result": {
+        "counts": {
+          "0011001100110011001100110011001100110011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 44,
+          "0011001100110011001100110011001100110011001100110011000100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000001": 1,
+          "0011001100110011001000110011001100110011001100110001001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000001": 1,
+          "0011001100110011001100110011001100110011001100010010001100110011001100110011001100110011001100110011000000000000000000000001000000000000000000000000000": 1,
+          "0011001100110011001100110011001100100011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011000100110011001100110011001100110011001100110011001100110011001100110011001100110011001100110011000100000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001100110011000100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001000110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100010011001100110011001100110011001100110011001100110011001100110011000000000000000001000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110000001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000001": 1,
+          "0010001100110011001100110011001100110011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001100100011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001100110011001100110011001100000011000000000000000000000000000000000000000000000001000": 1,
+          "0011001100110011001000110011001100110011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100100011001100110011001100110010001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100100011001100110011001100110011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001100110000001100110011001100110011000000000000000000000000000000000000010000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110010001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100110011001100110011001100110011001100110011001100100011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011001100010011001100110011001100110011001100110011001100110011001100110011000000000000000000000000000000000000000000000000000": 1,
+          "0011001100110011001100110011000100110011001100110011001100110011001100110011001100110011001100110011000000000000000100000000000000000000000000000000000": 1
+        },
+        "shots": 64,
+        "seed": 1729,
+        "sampler_submissions": 1,
+        "sampler": "qiskit_ibm_runtime.executor_sampler.Sampler",
+        "simulator": "qiskit-aer",
+        "simulator_method": "matrix_product_state",
+        "simulator_max_parallel_threads": 2,
+        "execution_seconds": 61.15899687500496,
+        "noise_enabled": false,
+        "compiled_circuit_qpy_sha256": "35ed30a32d090f0e75cd3fefbd2f5bddbce263db80eab3e2f8d25d77ccf0ff6a",
+        "noise_model": null,
+        "target": {
+          "backend": "fake_kingston",
+          "source": "bundled FakeKingston snapshot; no live hardware queried",
+          "target_selection": {
+            "name": "fake_kingston",
+            "fake_class": "FakeKingston",
+            "programming_capacity": 156,
+            "snapshot_date": "2026-04-15T09:15:15+02:00",
+            "offline": true,
+            "access_unverified": true
+          },
+          "snapshot_last_update": "2026-04-15 09:15:15+02:00",
+          "snapshot_properties_sha256": "aa1b59f2a2a3f077ed0a643cfb404b31038dcfdff984714f1fb5b7b594cba633",
+          "compile_seconds": 2.0092142499925103,
+          "instruction_compatible": true,
+          "unsupported_instructions": [],
+          "duration_lower_bound_seconds": 0.008601171999994777,
+          "missing_instruction_durations": [],
+          "duration_limitation": "No controller latency or server-side additions modeled.",
+          "resources": {
+            "width": 156,
+            "active_qubits": 154,
+            "active_qubit_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155
+            ],
+            "depth": 152570,
+            "two_qubit_gates": 89625,
+            "operations": {
+              "sx": 173974,
+              "rz": 89796,
+              "cz": 89625,
+              "reset": 4051,
+              "x": 1730,
+              "measure": 151
+            }
+          },
+          "versions": {
+            "python": "3.12.11",
+            "qiskit": "2.6.1",
+            "qiskit-aer": "0.18.2",
+            "qiskit-ibm-runtime": "0.51.0",
+            "numpy": "2.5.4"
+          }
+        },
+        "resources": {
+          "width": 156,
+          "active_qubits": 154,
+          "active_qubit_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ],
+          "depth": 152570,
+          "two_qubit_gates": 89625,
+          "operations": {
+            "sx": 173974,
+            "rz": 89796,
+            "cz": 89625,
+            "reset": 4051,
+            "x": 1730,
+            "measure": 151
+          }
+        },
+        "config": {
+          "system_qubits": 51,
+          "episodes": 8,
+          "good_actions": null,
+          "learning_enabled": true,
+          "invert_reward": false,
+          "phase_flip": false,
+          "policy_bits": 2
+        },
+        "host_training_feedback_calls": 0,
+        "versions": {
+          "python": "3.12.11",
+          "qiskit": "2.6.1",
+          "qiskit-aer": "0.18.2",
+          "qiskit-ibm-runtime": "0.51.0",
+          "numpy": "2.5.4"
+        },
+        "summary": {
+          "shots": 64,
+          "policy_bits_per_edge": 2,
+          "observed_ghz_fidelity": 0.859375,
+          "fidelity_wilson_95_percent_interval": [
+            0.7538371825842298,
+            0.9242142744396913
+          ],
+          "global_target_projection_successes": 55,
+          "mean_correct_edge_policy_fraction": 0.9965625,
+          "all_edge_policies_correct_fraction": 0.828125,
+          "ideal_fidelity_implied_by_measured_policy": 0.87109375,
+          "edge_correct_policy_fractions": [
+            1.0,
+            1.0,
+            0.984375,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.984375,
+            1.0,
+            0.984375,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.984375,
+            1.0,
+            0.96875,
+            1.0,
+            0.984375,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.96875,
+            1.0,
+            0.984375,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.984375,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "confidence_state_counts": [
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              62
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              61
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              2,
+              60
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              62
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              63
+            ],
+            [
+              64,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "boundary": {
+          "experiment": {
+            "system_qubits": 51,
+            "episodes": 8,
+            "good_actions": null,
+            "learning_enabled": true,
+            "invert_reward": false,
+            "phase_flip": false,
+            "policy_bits": 2
+          },
+          "system_qubits": 51,
+          "learned_memory_qubits": 100,
+          "shared_workspace_qubits": 3,
+          "policy_bits_per_edge": 2,
+          "host_training_feedback_calls": 0,
+          "training_task": "local Bell-probe entangler calibration",
+          "evaluation_task": "global GHZ fidelity via inverse target preparation",
+          "interpretation": "Each shot is an independent complete learning run."
+        },
+        "target_assumption": {
+          "name": "fake_kingston",
+          "fake_class": "FakeKingston",
+          "programming_capacity": 156,
+          "snapshot_date": "2026-04-15T09:15:15+02:00",
+          "offline": true,
+          "access_unverified": true
+        },
+        "target_fitted": true
+      }
+    }
+  ],
+  "project_version_at_archive": "0.4.0",
+  "simulator_defaults_checked_at_archive": {
+    "source": "Installed locked Aer options; same SDK versions as saved runs.",
+    "matrix_product_state_truncation_threshold": 1e-16,
+    "matrix_product_state_max_bond_dimension": null
+  },
+  "raw_report_sha256": "880d411b1d728a63a2b34a67981576f630963b880262865f0ac10b599032dd01",
+  "source_sha256_at_archive": {
+    "src/qpu_rl/__init__.py": "3c8466b98914c66782db512ddf660b48263089b7f464dadcf4e09d48c7988ca4",
+    "src/qpu_rl/__main__.py": "f94db6d0815adb08dc404e96da01ac1891cf484ae8939e1305e8a4505b34ab7b",
+    "src/qpu_rl/circuit.py": "948164eed1d3c098fc5b13ae0a7ef7daa25d4ec241656147660739d962879ed3",
+    "src/qpu_rl/confidence_policy.py": "d97e711832944caa08d3c12d4b77e22fc9317e0fb8bb75715867e28190f80743",
+    "src/qpu_rl/environment.py": "c5b5c450266083d8802b571089c5255c2a064a5c48ced0cf660c29ded39230f7",
+    "src/qpu_rl/execution.py": "d25ecb6055b7bf8339d2318b23b79ff81b5eabad3e419f966475e5df87cfdff2",
+    "src/qpu_rl/ibm_targets.py": "26b4359e3f56b71c1b0189d7c06b77ae635d84b6097158d2a5324d58ff120662",
+    "src/qpu_rl/large_circuit.py": "5b19b1be2ca388109ce451ada77beafd178fc87215b5708ee96cad030dbb62a0",
+    "src/qpu_rl/large_cli.py": "27210530ad3923826e383ed897dfa2578fc9063157482e8581f5abc3e0d41e21",
+    "src/qpu_rl/large_execution.py": "e860e3562f66f90f3ff21ef4e920cbae096bce195a7bde5c145f6afeb133561d",
+    "src/qpu_rl/large_reference.py": "5f7e8942be91ed3a9014a1e234b256415ba1f5ff5d09a39baa16a92484c669c1",
+    "src/qpu_rl/learner.py": "9bdfa47ae31c5cb90ae1616d6dd83a597e69268380c53870aeb9d8e8aee73143",
+    "src/qpu_rl/quantum_environment.py": "5f5ad58de331ed7c5f9fcf4299824192060ee09256b86d3170faef8ee2b073af",
+    "src/qpu_rl/reference.py": "ee0ea59c716d5738c15ea165cbbd32816d9779c9b270022607fb152bb745ae02",
+    "src/qpu_rl/target_validation.py": "0ee6c237efc95de95a501588c9cca48193cf813b6806ff969ea8eddc2ce40fae",
+    "scripts/run_advocate_target.py": "76ee12edea4866fd01d4b306324cd6f49d5f38deb17b8a21dc90b5636f21ac98",
+    "scripts/archive_advocate_results.py": "4b2959d85bb0e4fd4b9681a2859218953656435c24a7e19caba4bbd65322e682",
+    "pyproject.toml": "e6d5daac8ff9126e7df6f275a638483e0250828d15337fd151740ec32a209115",
+    "uv.lock": "0821c4c7b6abf32eb56dd7de372142a568be10dba1173fb177a72b00f6fe648b"
+  },
+  "consistency_review": {
+    "completed_conditions": 4,
+    "checks": [
+      "raw shot totals and output register layout",
+      "count decoding agrees with stored summary",
+      "independent exact reference agrees with stored expectation",
+      "one submission and no host feedback per condition",
+      "native instruction compatibility and target capacity",
+      "persistent model memory and offline target metadata"
+    ],
+    "hardware_validation": false,
+    "statistical_equivalence_claim": false
+  }
+}
